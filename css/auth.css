@@ -1,0 +1,1130 @@
+/* =====================================================
+  AUTH PAGES — LOGIN / SIGNUP
+===================================================== */
+
+.fp-auth-page {
+  min-height: 720px;
+  padding: 72px 24px;
+  background: radial-gradient(
+      circle at 18% 18%,
+      rgba(48, 174, 241, 0.18),
+      transparent 28%
+    ),
+    radial-gradient(circle at 88% 10%, rgba(255, 240, 2, 0.18), transparent 24%),
+    linear-gradient(135deg, #010830 0%, #06104a 56%, #010830 100%);
+}
+
+.fp-auth-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 470px;
+  gap: 34px;
+  align-items: stretch;
+}
+
+.fp-auth-panel {
+  position: relative;
+  overflow: hidden;
+  min-height: 620px;
+  padding: 54px;
+  border-radius: 30px;
+  background: linear-gradient(rgba(1, 8, 48, 0.08), rgba(1, 8, 48, 0.68)),
+    radial-gradient(
+      circle at top right,
+      rgba(0, 111, 242, 0.78),
+      transparent 34%
+    ),
+    linear-gradient(135deg, rgba(48, 174, 241, 0.18), rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.fp-auth-panel::before {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  right: -80px;
+  top: -80px;
+  border-radius: 50%;
+  background: rgba(255, 240, 2, 0.78);
+  filter: blur(2px);
+  opacity: 0.9;
+}
+
+.fp-auth-panel::after {
+  content: "FORGE";
+  position: absolute;
+  right: -20px;
+  bottom: 24px;
+  font-size: 130px;
+  line-height: 0.8;
+  font-weight: 700;
+  letter-spacing: -8px;
+  color: rgba(255, 255, 255, 0.045);
+  pointer-events: none;
+}
+
+.fp-auth-brand,
+.fp-auth-benefits {
+  position: relative;
+  z-index: 1;
+}
+
+.fp-auth-eyebrow {
+  margin: 0 0 16px;
+  color: var(--fp-yellow);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.6px;
+  text-transform: uppercase;
+}
+
+.fp-auth-brand h1 {
+  max-width: 640px;
+  margin: 0 0 22px;
+  color: #ffffff;
+  font-size: clamp(42px, 5vw, 76px);
+  line-height: 0.94;
+  letter-spacing: -3px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.fp-auth-brand p {
+  max-width: 560px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.fp-auth-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.fp-auth-benefits div {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.075);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.fp-auth-benefits strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.fp-auth-benefits span {
+  display: block;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.fp-auth-card {
+  padding: 38px;
+  border-radius: 30px;
+  background: #ffffff;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.22);
+}
+
+.fp-auth-card-head {
+  margin-bottom: 28px;
+}
+
+.fp-auth-card-head h2 {
+  margin: 0 0 8px;
+  color: var(--fp-navy);
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.fp-auth-card-head p {
+  margin: 0;
+  color: #6b7486;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.fp-auth-form {
+  display: grid;
+  gap: 18px;
+}
+
+.fp-auth-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.fp-auth-form label span {
+  color: var(--fp-navy);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.fp-auth-form input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #dce3ef;
+  border-radius: 14px;
+  color: var(--fp-navy);
+  background: #f9fbff;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+.fp-auth-form input:focus {
+  border-color: var(--fp-blue);
+  box-shadow: 0 0 0 3px rgba(0, 111, 242, 0.08);
+  background: #ffffff;
+}
+
+.fp-auth-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.fp-auth-check {
+  display: flex !important;
+  grid-template-columns: none !important;
+  align-items: center;
+  gap: 8px !important;
+  cursor: pointer;
+}
+
+.fp-auth-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--fp-blue);
+}
+
+.fp-auth-check span {
+  font-size: 14px !important;
+  color: #5d6678 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-weight: 600 !important;
+}
+
+.fp-auth-row a {
+  color: var(--fp-blue);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fp-auth-row a:hover {
+  color: var(--fp-blue-light);
+}
+
+.fp-auth-submit {
+  height: 50px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--fp-blue);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.fp-auth-submit:hover {
+  background: var(--fp-blue-light);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgba(0, 111, 242, 0.22);
+}
+
+.fp-auth-divider {
+  position: relative;
+  margin: 28px 0 18px;
+  text-align: center;
+}
+
+.fp-auth-divider::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: #e4e9f2;
+}
+
+.fp-auth-divider span {
+  position: relative;
+  z-index: 1;
+  padding: 0 12px;
+  background: #ffffff;
+  color: #7b8496;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.fp-auth-secondary {
+  height: 48px;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: var(--fp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.fp-auth-secondary:hover {
+  background: #dcecff;
+  color: var(--fp-navy);
+  transform: translateY(-1px);
+}
+
+.fp-auth-note {
+  margin: 22px 0 0;
+  color: #7a8497;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Login functional states */
+.fp-login-error {
+  display: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fff3f0;
+  border: 1px solid rgba(232, 56, 10, 0.18);
+  color: #b42318;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.fp-login-error.show {
+  display: block;
+}
+
+.fp-auth-demo {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid rgba(0, 111, 242, 0.2);
+  border-radius: 999px;
+  background: #eef6ff;
+  color: var(--fp-blue);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.fp-auth-demo:hover {
+  background: #dfeeff;
+  transform: translateY(-1px);
+}
+
+/* =====================================================
+  SIGNUP PAGE — MULTI-STEP TRADE ACCOUNT FLOW
+===================================================== */
+
+.forge-signup-flow {
+  min-height: calc(100vh - 120px);
+  display: grid;
+  grid-template-columns: minmax(420px, 1fr) minmax(460px, 1fr);
+  background: #ffffff;
+}
+
+/* Left panel */
+.forge-signup-flow .su-left {
+  position: relative;
+  overflow: hidden;
+  min-height: 760px;
+  padding: 80px 60px;
+  display: flex;
+  align-items: center;
+  background: var(--fp-navy);
+}
+
+.forge-signup-flow .su-left-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      ellipse 80% 60% at 20% 40%,
+      rgba(0, 111, 242, 0.22) 0%,
+      transparent 65%
+    ),
+    radial-gradient(circle at 84% 16%, rgba(255, 240, 2, 0.18), transparent 26%),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 59px,
+      rgba(48, 174, 241, 0.035) 60px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 59px,
+      rgba(48, 174, 241, 0.035) 60px
+    );
+}
+
+.forge-signup-flow .su-left::after {
+  content: "FORGE";
+  position: absolute;
+  left: 48px;
+  bottom: 30px;
+  font-size: 140px;
+  line-height: 0.8;
+  font-weight: 700;
+  letter-spacing: -8px;
+  color: rgba(255, 255, 255, 0.045);
+  pointer-events: none;
+}
+
+.forge-signup-flow .su-left-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+.forge-signup-flow .su-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(255, 240, 2, 0.1);
+  border: 1px solid rgba(255, 240, 2, 0.28);
+  color: var(--fp-yellow);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+  text-transform: uppercase;
+}
+
+.forge-signup-flow .su-left h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(38px, 4.6vw, 72px);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -3px;
+  text-transform: uppercase;
+}
+
+.forge-signup-flow .su-left h1.yellow {
+  color: var(--fp-yellow);
+  margin-bottom: 24px;
+}
+
+.forge-signup-flow .su-left-sub {
+  max-width: 520px;
+  margin: 0 0 42px;
+  color: rgba(255, 255, 255, 0.64);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.forge-signup-flow .su-props-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.forge-signup-flow .su-prop-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(48, 174, 241, 0.16);
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.forge-signup-flow .su-prop-card:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.078);
+  border-color: rgba(48, 174, 241, 0.42);
+}
+
+.forge-signup-flow .su-prop-card-icon {
+  font-size: 24px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.forge-signup-flow .su-prop-card-title {
+  margin-bottom: 4px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.forge-signup-flow .su-prop-card-sub {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* Right panel */
+.forge-signup-flow .su-right {
+  position: relative;
+  min-height: 760px;
+  padding: 64px 44px 64px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff;
+  border-left: 1px solid rgba(0, 111, 242, 0.12);
+}
+
+.forge-signup-flow .su-right::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--fp-blue),
+    var(--fp-blue-light),
+    var(--fp-yellow)
+  );
+}
+
+.forge-signup-flow .su-discount {
+  position: absolute;
+  top: 28px;
+  right: 32px;
+  padding: 7px 15px;
+  border-radius: 999px;
+  background: var(--fp-yellow);
+  color: var(--fp-navy);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.forge-signup-flow .su-register-heading {
+  width: 100%;
+  margin-bottom: 18px;
+  color: var(--fp-blue);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+}
+
+/* Step indicator */
+.forge-signup-flow .su-steps {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.forge-signup-flow .su-step-wrap {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.forge-signup-flow .su-step-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(0, 111, 242, 0.2);
+  color: #a9b2c6;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.forge-signup-flow .su-step-dot.active {
+  background: var(--fp-blue);
+  border-color: var(--fp-blue);
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(0, 111, 242, 0.24);
+}
+
+.forge-signup-flow .su-step-dot.done {
+  background: #eef6ff;
+  border-color: var(--fp-blue);
+  color: var(--fp-blue);
+}
+
+.forge-signup-flow .su-step-line {
+  flex: 1;
+  height: 2px;
+  border-radius: 999px;
+  background: rgba(0, 111, 242, 0.12);
+  transition: background 0.25s ease;
+}
+
+.forge-signup-flow .su-step-line.done {
+  background: var(--fp-blue);
+}
+
+.forge-signup-flow .su-step-labels {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 36px;
+}
+
+.forge-signup-flow .su-step-labels span {
+  color: rgba(1, 8, 48, 0.45);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+}
+
+.forge-signup-flow .su-step-labels span:nth-child(2),
+.forge-signup-flow .su-step-labels span:nth-child(3) {
+  text-align: center;
+}
+
+.forge-signup-flow .su-step-labels span:last-child {
+  text-align: right;
+}
+
+/* Form */
+.forge-signup-flow .su-step-panel {
+  max-width: none;
+  width: 100%;
+}
+
+.forge-signup-flow .su-form-title {
+  margin-bottom: 6px;
+  color: var(--fp-navy);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.forge-signup-flow .su-form-sub {
+  margin: 0 0 30px;
+  color: #5f6a80;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.forge-signup-flow .su-field {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.forge-signup-flow .su-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.forge-signup-flow .su-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #687287;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.forge-signup-flow .su-input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid rgba(0, 111, 242, 0.16);
+  border-radius: 14px;
+  padding: 0 15px;
+  background: #f8faff;
+  color: var(--fp-navy);
+  outline: none;
+  font-family: inherit;
+  font-size: 15px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+.forge-signup-flow select.su-input {
+  cursor: pointer;
+}
+
+.forge-signup-flow .su-input::placeholder {
+  color: #a7b0c3;
+}
+
+.forge-signup-flow .su-input:focus {
+  border-color: var(--fp-blue);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(0, 111, 242, 0.08);
+}
+
+.forge-signup-flow .su-input.is-valid {
+  border-color: rgba(34, 197, 94, 0.55);
+}
+
+.forge-signup-flow .su-input-icon {
+  position: relative;
+}
+
+.forge-signup-flow .su-input-icon .su-input {
+  padding-left: 44px;
+}
+
+.forge-signup-flow .su-input-icon .icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  z-index: 2;
+  transform: translateY(-50%);
+  font-size: 15px;
+  opacity: 0.55;
+}
+
+.forge-signup-flow .su-submit {
+  width: 100%;
+  min-height: 52px;
+  margin-bottom: 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--fp-blue);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+}
+
+.forge-signup-flow .su-submit:hover {
+  background: var(--fp-blue-light);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(0, 111, 242, 0.24);
+}
+
+.forge-signup-flow .su-back-btn {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: rgba(1, 8, 48, 0.38);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px;
+  transition: color 0.18s ease;
+}
+
+.forge-signup-flow .su-back-btn:hover {
+  color: var(--fp-blue);
+}
+
+.forge-signup-flow .su-login {
+  text-align: center;
+  color: #677288;
+  font-size: 14px;
+}
+
+.forge-signup-flow .su-login a {
+  color: var(--fp-blue);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.forge-signup-flow .su-login a:hover {
+  color: var(--fp-blue-light);
+}
+
+/* Trade badge */
+.forge-signup-flow .su-trade-badge {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 15px 16px;
+  border-radius: 16px;
+  background: rgba(255, 240, 2, 0.1);
+  border: 1px solid rgba(255, 240, 2, 0.35);
+}
+
+.forge-signup-flow .su-trade-badge-icon {
+  font-size: 20px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.forge-signup-flow .su-trade-badge p {
+  margin: 0;
+  color: #5f6a80;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.forge-signup-flow .su-trade-badge strong {
+  color: #9a7000;
+  font-weight: 700;
+}
+
+/* Password strength */
+.forge-signup-flow .su-pw-strength {
+  display: flex;
+  gap: 5px;
+  margin-top: 9px;
+}
+
+.forge-signup-flow .su-pw-bar {
+  flex: 1;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(1, 8, 48, 0.08);
+  transition: background 0.25s ease;
+}
+
+.forge-signup-flow .su-pw-bar.weak {
+  background: #e8380a;
+}
+
+.forge-signup-flow .su-pw-bar.ok {
+  background: var(--fp-yellow);
+}
+
+.forge-signup-flow .su-pw-bar.strong {
+  background: #22c55e;
+}
+
+.forge-signup-flow .su-pw-hint {
+  margin-top: 7px;
+  color: #5f6a80;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Checkboxes */
+.forge-signup-flow .su-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.forge-signup-flow .su-checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex: 1;
+  min-width: 220px;
+  padding: 12px 13px;
+  border-radius: 14px;
+  background: #f8faff;
+  border: 1px solid rgba(0, 111, 242, 0.1);
+  color: #5f6a80;
+  font-size: 14px;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.forge-signup-flow .su-checkbox-label:hover {
+  border-color: rgba(0, 111, 242, 0.22);
+  background: #ffffff;
+}
+
+.forge-signup-flow .su-checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  accent-color: var(--fp-blue);
+  cursor: pointer;
+}
+
+.forge-signup-flow .su-checkbox-label a {
+  color: var(--fp-blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.forge-signup-flow .su-checkbox-label a:hover {
+  color: var(--fp-blue-light);
+}
+
+.forge-signup-flow .su-checkbox-label small {
+  display: block;
+  margin-top: 4px;
+  color: #7a8497;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Validation */
+.forge-signup-flow .su-field.has-error .su-input {
+  border-color: rgba(232, 56, 10, 0.65);
+  background: #fff8f6;
+  box-shadow: 0 0 0 3px rgba(232, 56, 10, 0.06);
+}
+
+.forge-signup-flow .su-error {
+  display: none;
+  margin-top: 7px;
+  color: #e8380a;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.forge-signup-flow .su-field.has-error .su-error {
+  display: block;
+}
+
+.forge-signup-flow .su-checkbox-label.has-error {
+  background: #fff8f6;
+  border-color: rgba(232, 56, 10, 0.22);
+}
+
+.forge-signup-flow .su-checkbox-label.has-error .su-error {
+  display: block;
+  width: 100%;
+  margin-left: 0;
+}
+
+/* Success */
+.forge-signup-flow .su-success {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.forge-signup-flow .su-success-icon {
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 22px;
+  border-radius: 999px;
+  background: #eefbf3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 44px;
+}
+
+.forge-signup-flow .su-success h2 {
+  margin: 0 0 12px;
+  color: var(--fp-navy);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.forge-signup-flow .su-success p {
+  max-width: 440px;
+  margin: 0 auto 30px;
+  color: #5f6a80;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.forge-signup-flow .su-success p span {
+  color: #9a7000;
+  font-weight: 700;
+}
+
+.forge-signup-flow .su-success-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* =====================================================
+  RESPONSIVE
+===================================================== */
+
+@media (max-width: 1050px) {
+  .fp-auth-container,
+  .forge-signup-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .fp-auth-panel {
+    min-height: 420px;
+  }
+
+  .forge-signup-flow .su-left {
+    min-height: 520px;
+    padding: 60px 36px;
+  }
+
+  .forge-signup-flow .su-right {
+    min-height: auto;
+    padding: 56px 36px;
+    border-left: 0;
+  }
+
+  .forge-signup-flow .su-step-panel {
+    max-width: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .fp-auth-page {
+    padding: 36px 16px;
+  }
+
+  .fp-auth-panel,
+  .fp-auth-card {
+    border-radius: 22px;
+    padding: 26px;
+  }
+
+  .fp-auth-benefits,
+  .forge-signup-flow .su-props-grid,
+  .forge-signup-flow .su-field-row {
+    grid-template-columns: 1fr;
+  }
+
+  .fp-auth-brand h1 {
+    font-size: 40px;
+    letter-spacing: -1.6px;
+  }
+
+  .fp-auth-brand p {
+    font-size: 16px;
+  }
+
+  .fp-auth-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .forge-signup-flow .su-left,
+  .forge-signup-flow .su-right {
+    padding: 42px 20px;
+  }
+
+  .forge-signup-flow .su-left {
+    min-height: auto;
+  }
+
+  .forge-signup-flow .su-left h1 {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+  }
+
+  .forge-signup-flow .su-left-sub {
+    font-size: 15px;
+  }
+
+  .forge-signup-flow .su-discount {
+    position: static;
+    width: fit-content;
+    margin: 0 0 24px;
+  }
+
+  .forge-signup-flow .su-step-labels span {
+    font-size: 8px;
+  }
+
+  .forge-signup-flow .su-step-dot {
+    width: 30px;
+    height: 30px;
+  }
+
+  .forge-signup-flow .su-checkbox-label {
+    min-width: 100%;
+  }
+}
+
+/* =====================================================
+  AUTH PASSWORD REVEAL BUTTON
+===================================================== */
+
+.fp-password-field {
+  position: relative;
+}
+
+.fp-password-field input {
+  padding-right: 48px;
+}
+
+.fp-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #667085;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.fp-password-toggle:hover {
+  background: #eef6ff;
+  color: var(--fp-blue);
+}
+
+/* =====================================================
+  AUTH PASSWORD REVEAL ICON — SVG VERSION
+===================================================== */
+
+.fp-password-toggle {
+  font-size: 0;
+}
+
+.fp-password-toggle::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  display: block;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 5C6.5 5 2.1 8.4 1 12c1.1 3.6 5.5 7 11 7s9.9-3.4 11-7c-1.1-3.6-5.5-7-11-7Zm0 11.5A4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 0 1 0 9Zm0-2A2.5 2.5 0 1 0 12 9.5a2.5 2.5 0 0 0 0 5Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+.fp-password-toggle.is-visible::before {
+  mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.3 2 22 20.7 20.7 22l-3-3A12.5 12.5 0 0 1 12 20C6.5 20 2.1 16.6 1 13c.5-1.7 1.8-3.4 3.5-4.7L2 3.3 3.3 2Zm5 8.3A4.5 4.5 0 0 0 13.7 15.7l-1.8-1.8a2.5 2.5 0 0 1-3.1-3.1l-.5-.5ZM12 6c5.5 0 9.9 3.4 11 7a9.8 9.8 0 0 1-2.8 4.2l-3.1-3.1A4.5 4.5 0 0 0 10.9 8l-2-2c1-.1 2-.1 3.1 0Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}

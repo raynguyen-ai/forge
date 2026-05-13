@@ -1,0 +1,71 @@
+<!-- =====================================================
+  FORGE ORDER DETAIL PAGE
+===================================================== -->
+
+<section class="acct-page order-detail-page">
+  <div class="acct-wrapper">
+    <section class="acct-hero">
+      <div>
+        <p class="acct-kicker">Order Detail</p>
+        <h1 id="orderDetailTitle">Order details</h1>
+        <p id="orderDetailSubtitle">
+          Review your order information, delivery details and purchased items.
+        </p>
+      </div>
+
+      <div class="acct-hero-actions">
+        <a href="/account" class="acct-outline-btn" data-link
+          >Back to Account</a
+        >
+        <button
+          type="button"
+          class="acct-btn order-again-btn"
+          id="orderAgainButton"
+        >
+          Order Again
+        </button>
+      </div>
+    </section>
+
+    <section class="order-detail-layout">
+      <main class="order-detail-main">
+        <section class="acct-panel">
+          <div class="acct-panel-head">
+            <div>
+              <p class="acct-kicker">Items</p>
+              <h2>Products ordered</h2>
+            </div>
+          </div>
+
+          <div id="orderDetailItems" class="order-detail-items"></div>
+        </section>
+
+        <section class="acct-panel">
+          <div class="acct-panel-head">
+            <div>
+              <p class="acct-kicker">Checkout Info</p>
+              <h2>Delivery & notes</h2>
+            </div>
+          </div>
+
+          <div
+            id="orderDetailCheckoutInfo"
+            class="order-detail-info-grid"
+          ></div>
+        </section>
+      </main>
+
+      <aside class="order-detail-sidebar">
+        <div class="acct-contact-card">
+          <h3>Order summary</h3>
+          <div id="orderDetailSummary" class="order-detail-summary"></div>
+        </div>
+
+        <div class="acct-contact-card">
+          <h3>Order status</h3>
+          <div id="orderDetailStatus" class="order-detail-status"></div>
+        </div>
+      </aside>
+    </section>
+  </div>
+</section>

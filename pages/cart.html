@@ -1,0 +1,327 @@
+<!-- =====================================================
+  FORGE CART / CHECKOUT FLOW
+  Routes:
+  /cart       = Review Order
+  /checkout   = Delivery
+  /extra_info = Extra Info
+  /payment    = Payment
+===================================================== -->
+
+<section class="fp-checkout-page">
+  <div class="fp-checkout-container">
+    <!-- Checkout Steps -->
+    <nav class="fp-checkout-steps" aria-label="Checkout steps">
+      <a href="/cart" data-link class="fp-checkout-step" data-step-link="cart">
+        <span>Review Order</span>
+      </a>
+
+      <span class="fp-step-chevron">›</span>
+
+      <a
+        href="/checkout"
+        data-link
+        class="fp-checkout-step"
+        data-step-link="checkout"
+      >
+        <span>Delivery</span>
+      </a>
+
+      <span class="fp-step-chevron">›</span>
+
+      <a
+        href="/extra_info"
+        data-link
+        class="fp-checkout-step"
+        data-step-link="extra_info"
+      >
+        <span>Extra Info</span>
+      </a>
+
+      <span class="fp-step-chevron">›</span>
+
+      <a
+        href="/payment"
+        data-link
+        class="fp-checkout-step"
+        data-step-link="payment"
+      >
+        <span>Payment</span>
+      </a>
+    </nav>
+
+    <!-- STEP 1: REVIEW ORDER -->
+    <div class="fp-checkout-panel" id="checkoutStepCart">
+      <div class="fp-checkout-layout review-layout">
+        <main class="fp-review-order">
+          <div id="cartItemsList"></div>
+
+          <div class="fp-review-actions">
+            <a href="/products" data-link class="fp-dark-btn">
+              ‹ Continue Shopping
+            </a>
+
+            <a
+              href="/checkout"
+              data-link
+              class="fp-blue-btn"
+              id="cartCheckoutButton"
+            >
+              Process Checkout ›
+            </a>
+          </div>
+        </main>
+
+        <aside class="fp-order-summary fp-review-summary">
+          <h2>Order Summary</h2>
+          <p>25 item(s) - $399.38</p>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-row">
+            <span>Subtotal</span>
+            <strong>$363.07</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Delivery</span>
+            <strong>$0.00</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Taxes</span>
+            <strong>$36.31</strong>
+          </div>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-total-row">
+            <span>Total</span>
+            <strong>$399.38</strong>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- STEP 2: DELIVERY -->
+    <div class="fp-checkout-panel" id="checkoutStepDelivery">
+      <div class="fp-checkout-layout">
+        <main class="fp-checkout-main">
+          <h2 class="fp-checkout-section-title">Choose a delivery method</h2>
+
+          <div class="fp-delivery-options">
+            <label class="fp-delivery-option active">
+              <input type="radio" name="deliveryMethod" checked />
+              <div>
+                <strong>Shipping</strong>
+                <span>Shipping</span>
+              </div>
+              <em>Free</em>
+            </label>
+
+            <label class="fp-delivery-option">
+              <input type="radio" name="deliveryMethod" />
+              <div>
+                <strong>Pick up in store</strong>
+              </div>
+              <em>Free</em>
+            </label>
+          </div>
+
+          <h2 class="fp-checkout-section-title">Delivery address</h2>
+
+          <div id="checkoutAddressArea"></div>
+        </main>
+
+        <aside class="fp-order-summary">
+          <h2>Order summary</h2>
+          <p>25 item(s) - $399.38</p>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-row">
+            <span>Subtotal</span>
+            <strong>$363.07</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Delivery</span>
+            <strong>$0.00</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Taxes</span>
+            <strong>$36.31</strong>
+          </div>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-total-row">
+            <span>Total</span>
+            <strong>$399.38</strong>
+          </div>
+
+          <button class="fp-promo-link" type="button">
+            I have a promo code
+          </button>
+
+          <a href="/extra_info" data-link class="fp-confirm-btn">Confirm ›</a>
+
+          <div class="fp-summary-or"><span>or</span></div>
+
+          <a href="/cart" data-link class="fp-back-link">‹ Back to cart</a>
+        </aside>
+      </div>
+    </div>
+
+    <!-- STEP 3: EXTRA INFO -->
+    <div class="fp-checkout-panel" id="checkoutStepExtraInfo">
+      <div class="fp-checkout-layout">
+        <main class="fp-checkout-main">
+          <h1 class="fp-extra-heading">Extra info</h1>
+
+          <div class="fp-extra-form">
+            <label>
+              <span>Purchase Order Number</span>
+              <input
+                type="text"
+                id="checkoutPurchaseOrder"
+                placeholder="e.g. PO-10482"
+              />
+            </label>
+
+            <label>
+              <span>Notes for Forge<br />Customer Service</span>
+              <textarea
+                id="checkoutCustomerNote"
+                placeholder="Delivery notes, job reference, site instructions, etc."
+              ></textarea>
+            </label>
+          </div>
+
+          <div class="fp-extra-save-status" id="checkoutExtraInfoStatus"></div>
+
+          <div class="fp-extra-actions">
+            <a href="/checkout" data-link class="fp-back-link">
+              ‹ Return to shipping
+            </a>
+
+            <a href="/payment" data-link class="fp-blue-btn">
+              Continue checkout ›
+            </a>
+          </div>
+        </main>
+
+        <aside class="fp-order-summary">
+          <h2>Order summary</h2>
+          <p>25 item(s) - $399.38</p>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-row">
+            <span>Subtotal</span>
+            <strong>$363.07</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Delivery</span>
+            <strong>$0.00</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Taxes</span>
+            <strong>$36.31</strong>
+          </div>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-total-row">
+            <span>Total</span>
+            <strong>$399.38</strong>
+          </div>
+
+          <button class="fp-promo-link" type="button">
+            I have a promo code
+          </button>
+        </aside>
+      </div>
+    </div>
+
+    <!-- STEP 4: PAYMENT -->
+    <div class="fp-checkout-panel" id="checkoutStepPayment">
+      <div class="fp-checkout-layout">
+        <main class="fp-checkout-main">
+          <h1 class="fp-extra-heading">Confirm order</h1>
+
+          <div id="paymentAddressConfirm"></div>
+
+          <h2 class="fp-checkout-section-title">Choose a payment method</h2>
+
+          <div class="fp-payment-box">
+            <label class="fp-payment-method">
+              <input type="radio" name="paymentMethod" />
+              <span>Demo</span>
+              <em>⚠️</em>
+              <strong>Card</strong>
+            </label>
+
+            <label class="fp-payment-method expanded">
+              <input type="radio" name="paymentMethod" />
+              <div>
+                <span>Eway</span>
+                <p>You will be connected with eWAY.</p>
+                <p>
+                  Note: If you are using a Commonwealth Bank issued card, you
+                  could have two different CVV/CVNs, one for digital and one for
+                  physical card. Please ensure you enter the correct CVV/CVN
+                  when processing payment.
+                </p>
+              </div>
+              <strong>eWAY</strong>
+            </label>
+          </div>
+        </main>
+
+        <aside class="fp-order-summary">
+          <h2>Order summary</h2>
+          <p>25 item(s) - $399.38</p>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-row">
+            <span>Subtotal</span>
+            <strong>$363.07</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Delivery</span>
+            <strong>$0.00</strong>
+          </div>
+
+          <div class="fp-summary-row">
+            <span>Taxes</span>
+            <strong>$36.31</strong>
+          </div>
+
+          <div class="fp-summary-divider"></div>
+
+          <div class="fp-summary-total-row">
+            <span>Total</span>
+            <strong>$399.38</strong>
+          </div>
+
+          <button class="fp-promo-link" type="button">
+            I have a promo code
+          </button>
+
+          <button class="fp-pay-now-btn" type="button">Pay now</button>
+
+          <div class="fp-summary-or"><span>or</span></div>
+
+          <a href="/checkout" data-link class="fp-back-link">
+            ‹ Back to delivery
+          </a>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>

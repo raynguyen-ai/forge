@@ -1,0 +1,341 @@
+/* =====================================================
+  CHECKOUT ORDER SUMMARY — LOYALTY PROGRAM
+===================================================== */
+
+.fp-review-summary {
+  display: block;
+}
+
+.fp-loyalty-box {
+  margin: 22px 0;
+  padding: 16px;
+  border-radius: 14px;
+  background: radial-gradient(
+      circle at top right,
+      rgba(255, 240, 2, 0.22),
+      transparent 34%
+    ),
+    #f7faff;
+  border: 1px solid rgba(0, 111, 242, 0.14);
+}
+
+.fp-loyalty-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.fp-loyalty-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 111, 242, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.fp-loyalty-head strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--fp-navy);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.fp-loyalty-head p {
+  margin: 0;
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.fp-loyalty-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 7px 0;
+  border-top: 1px solid rgba(1, 8, 48, 0.07);
+}
+
+.fp-loyalty-row span {
+  color: #667085;
+  font-size: 12px;
+}
+
+.fp-loyalty-row strong {
+  color: var(--fp-navy);
+  font-size: 12px;
+  font-weight: 800;
+  text-align: right;
+  line-height: 1.35;
+}
+
+.fp-loyalty-progress {
+  height: 7px;
+  margin: 10px 0 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(0, 111, 242, 0.1);
+}
+
+.fp-loyalty-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--fp-blue), var(--fp-blue-light));
+}
+
+.fp-loyalty-points {
+  padding: 11px 12px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 111, 242, 0.12);
+  color: var(--fp-navy);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.fp-loyalty-points strong {
+  color: var(--fp-blue);
+  font-weight: 800;
+}
+
+.fp-loyalty-link {
+  display: inline-flex;
+  margin-top: 10px;
+  color: var(--fp-blue);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.fp-loyalty-link:hover {
+  color: var(--fp-blue-light);
+  text-decoration: underline;
+}
+
+.fp-summary-primary-auto {
+  margin-top: 14px;
+}
+
+.fp-summary-points-discount strong {
+  color: #1fa34a;
+  font-weight: 800;
+}
+
+/* =====================================================
+  PLUMBERS POINTS JOIN / MEMBER CTA
+===================================================== */
+
+.pp-optin-wrap {
+  max-width: 760px;
+  margin: 42px auto 0;
+  padding: 28px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #ffffff 0%, #f7fbff 100%);
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  box-shadow: 0 18px 46px rgba(1, 8, 48, 0.08);
+  text-align: center;
+}
+
+.pp-optin-wrap .pp-btn {
+  min-width: 250px;
+  min-height: 52px;
+  margin: 0 auto 16px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 32px rgba(0, 111, 242, 0.22);
+}
+
+.pp-optin-wrap > p {
+  max-width: 520px;
+  margin: 2px auto 0;
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.pp-optin-wrap > p a {
+  color: var(--fp-blue);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.pp-optin-wrap > p a:hover {
+  text-decoration: underline;
+}
+
+#ppOptinWrap::before {
+  content: "Free to join";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  margin: 0 auto 14px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: #eef6ff;
+  color: var(--fp-blue);
+  font-size: 12px;
+  font-weight: 950;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+#ppOptinWrap .pp-btn {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Member state */
+#ppMemberWrap {
+  max-width: 860px;
+  margin: 42px auto 0;
+  padding: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #010830 0%, #06235f 55%, #006ff2 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 70px rgba(1, 8, 48, 0.22);
+  overflow: hidden;
+  color: #ffffff;
+  text-align: left;
+}
+
+#ppMemberWrap h3 {
+  margin: 0;
+  padding: 30px 32px 6px;
+  color: #ffffff;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1;
+  letter-spacing: -1px;
+  font-weight: 950;
+}
+
+#ppMemberWrap > p {
+  max-width: 680px;
+  margin: 0;
+  padding: 0 32px 26px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+#ppMemberWrap .pp-hero-actions {
+  margin: 0;
+  padding: 22px 32px 30px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#ppMemberWrap .pp-btn {
+  min-height: 52px;
+  min-width: 208px;
+  margin: 0;
+  padding: 0 24px;
+  border-radius: 10px;
+  background: #fff002;
+  color: #010830;
+  font-weight: 950;
+  box-shadow: 0 14px 34px rgba(255, 240, 2, 0.22);
+}
+
+#ppMemberWrap .pp-btn:hover {
+  transform: translateY(-1px);
+  background: #fff44d;
+}
+
+#ppMemberWrap .ps-link-btn {
+  min-height: 52px;
+  min-width: 208px;
+  padding: 0 24px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+#ppMemberWrap .ps-link-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Desktop joined state: primary left, secondary actions right */
+@media (min-width: 761px) {
+  #ppMemberWrap .pp-hero-actions {
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  #ppMemberWrap .pp-hero-actions .pp-btn {
+    margin-right: auto;
+  }
+
+  #ppMemberWrap .pp-hero-actions .ps-link-btn {
+    margin-left: 0;
+  }
+}
+
+/* Better spacing around the 1-2-3 section */
+.pp-join-section .pp-step-cards {
+  margin-top: 28px;
+}
+
+.pp-join-section .pp-step-card {
+  min-height: 220px;
+}
+
+/* =====================================================
+  MOBILE
+===================================================== */
+
+@media (max-width: 760px) {
+  .pp-optin-wrap,
+  #ppMemberWrap {
+    margin-top: 30px;
+    border-radius: 10px;
+  }
+
+  .pp-optin-wrap {
+    padding: 22px 18px;
+  }
+
+  .pp-optin-wrap .pp-btn {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #ppMemberWrap h3 {
+    padding: 26px 22px 8px;
+  }
+
+  #ppMemberWrap > p {
+    padding: 0 22px 22px;
+  }
+
+  #ppMemberWrap .pp-hero-actions {
+    padding: 18px 22px 24px;
+    flex-direction: column;
+  }
+
+  #ppMemberWrap .pp-btn,
+  #ppMemberWrap .ps-link-btn {
+    width: 100%;
+    min-width: 0;
+  }
+}

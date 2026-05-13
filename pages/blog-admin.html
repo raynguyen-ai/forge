@@ -1,0 +1,265 @@
+<!-- =====================================================
+  FORGE BLOG ADMIN — MOCK CMS PROTOTYPE
+===================================================== -->
+
+<section class="fp-blog-admin-page">
+  <!-- HERO -->
+  <section class="fp-blog-admin-hero">
+    <div class="fp-blog-admin-container fp-blog-admin-hero-grid">
+      <div>
+        <p class="fp-blog-admin-kicker">Mock Blog Admin</p>
+
+        <h1>Manage Forge blog content.</h1>
+
+        <p>
+          This prototype shows how Forge staff could create, edit, preview and
+          export blog posts before the real backend or CMS is connected.
+        </p>
+
+        <div class="fp-blog-admin-hero-actions">
+          <a href="/blog" class="fp-blog-admin-btn yellow" data-link>
+            View Blog
+          </a>
+
+          <button
+            type="button"
+            class="fp-blog-admin-btn secondary"
+            id="fpAdminNewPostBtn"
+          >
+            New Post
+          </button>
+        </div>
+      </div>
+
+      <div class="fp-blog-admin-hero-card">
+        <span>PROTOTYPE ONLY</span>
+        <strong>JSON now. Database later.</strong>
+        <p>
+          For now, changes live in the browser preview. Later, the same fields
+          can connect to Odoo, HubSpot, WordPress/headless CMS or a custom
+          admin.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <section class="fp-blog-admin-main">
+    <div class="fp-blog-admin-container fp-blog-admin-layout">
+      <!-- POST LIST -->
+      <aside class="fp-blog-admin-sidebar">
+        <div class="fp-blog-admin-panel">
+          <div class="fp-blog-admin-panel-head">
+            <div>
+              <p class="fp-blog-admin-kicker">Posts</p>
+              <h2>Blog Library</h2>
+            </div>
+
+            <button type="button" id="fpAdminReloadBtn">Reload</button>
+          </div>
+
+          <label class="fp-blog-admin-search">
+            <span>Search posts</span>
+            <input
+              type="search"
+              id="fpAdminPostSearch"
+              placeholder="Search title, category, slug..."
+            />
+          </label>
+
+          <div class="fp-blog-admin-post-list" id="fpAdminPostList">
+            <div class="fp-blog-admin-loading">Loading posts...</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- EDITOR -->
+      <main class="fp-blog-admin-editor">
+        <div class="fp-blog-admin-panel">
+          <div class="fp-blog-admin-panel-head">
+            <div>
+              <p class="fp-blog-admin-kicker">Editor</p>
+              <h2>Post Details</h2>
+            </div>
+
+            <div class="fp-blog-admin-status-pill" id="fpAdminStatusPill">
+              Draft
+            </div>
+          </div>
+
+          <form class="fp-blog-admin-form" id="fpAdminForm">
+            <label class="full">
+              <span>Title</span>
+              <input
+                type="text"
+                id="fpAdminTitle"
+                placeholder="Blog post title"
+              />
+            </label>
+
+            <label>
+              <span>Slug</span>
+              <input
+                type="text"
+                id="fpAdminSlug"
+                placeholder="van-stock-essentials"
+              />
+            </label>
+
+            <label>
+              <span>Category</span>
+              <select id="fpAdminCategory">
+                <option value="trade-tips">Trade Tips</option>
+                <option value="product-guides">Product Guides</option>
+                <option value="forge-news">Forge News</option>
+                <option value="business-tips">Business Tips</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Author</span>
+              <input type="text" id="fpAdminAuthor" placeholder="Forge Team" />
+            </label>
+
+            <label>
+              <span>Publish Date</span>
+              <input type="date" id="fpAdminDate" />
+            </label>
+
+            <label>
+              <span>Read Time</span>
+              <input
+                type="text"
+                id="fpAdminReadTime"
+                placeholder="5 min read"
+              />
+            </label>
+
+            <label>
+              <span>Status</span>
+              <select id="fpAdminStatus">
+                <option value="draft">Draft</option>
+                <option value="published">Published</option>
+              </select>
+            </label>
+
+            <label class="full">
+              <span>Excerpt</span>
+              <textarea
+                id="fpAdminExcerpt"
+                placeholder="Short summary shown on the blog card..."
+              ></textarea>
+            </label>
+
+            <label class="full">
+              <span>Featured Image URL</span>
+              <input type="url" id="fpAdminImage" placeholder="https://..." />
+            </label>
+
+            <label class="full">
+              <span>Image Alt Text</span>
+              <input
+                type="text"
+                id="fpAdminImageAlt"
+                placeholder="Describe the image"
+              />
+            </label>
+
+            <label>
+              <span>Featured Article</span>
+              <select id="fpAdminFeatured">
+                <option value="false">No</option>
+                <option value="true">Yes</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Tags</span>
+              <input
+                type="text"
+                id="fpAdminTags"
+                placeholder="Van Stock, Trade Tips, Ordering"
+              />
+            </label>
+
+            <label class="full">
+              <span>SEO Title</span>
+              <input
+                type="text"
+                id="fpAdminSeoTitle"
+                placeholder="SEO page title"
+              />
+            </label>
+
+            <label class="full">
+              <span>Meta Description</span>
+              <textarea
+                id="fpAdminMetaDescription"
+                placeholder="SEO meta description..."
+              ></textarea>
+            </label>
+          </form>
+        </div>
+
+        <!-- CONTENT BUILDER -->
+        <div class="fp-blog-admin-panel">
+          <div class="fp-blog-admin-panel-head">
+            <div>
+              <p class="fp-blog-admin-kicker">Content Builder</p>
+              <h2>Article Blocks</h2>
+            </div>
+
+            <div class="fp-blog-admin-block-actions">
+              <button type="button" data-add-block="heading">Heading</button>
+              <button type="button" data-add-block="paragraph">
+                Paragraph
+              </button>
+              <button type="button" data-add-block="list">List</button>
+              <button type="button" data-add-block="quote">Quote</button>
+            </div>
+          </div>
+
+          <div class="fp-blog-admin-block-list" id="fpAdminBlockList">
+            <div class="fp-blog-admin-empty">
+              Select a post or create a new one.
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- PREVIEW / JSON -->
+      <aside class="fp-blog-admin-preview">
+        <div class="fp-blog-admin-panel">
+          <div class="fp-blog-admin-panel-head">
+            <div>
+              <p class="fp-blog-admin-kicker">Preview</p>
+              <h2>Live Card</h2>
+            </div>
+          </div>
+
+          <div id="fpAdminPreviewCard">
+            <div class="fp-blog-admin-empty">No post selected.</div>
+          </div>
+        </div>
+
+        <div class="fp-blog-admin-panel">
+          <div class="fp-blog-admin-panel-head">
+            <div>
+              <p class="fp-blog-admin-kicker">Export</p>
+              <h2>JSON Output</h2>
+            </div>
+
+            <button type="button" id="fpAdminCopyJsonBtn">Copy</button>
+          </div>
+
+          <pre class="fp-blog-admin-json" id="fpAdminJsonOutput">{}</pre>
+
+          <p class="fp-blog-admin-note">
+            Prototype note: this does not save to the server yet. Copy this JSON
+            into <code>/data/blog-posts.json</code> for now.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</section>

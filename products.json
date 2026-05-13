@@ -1,0 +1,3031 @@
+[
+  {
+    "id": 1,
+    "name": "Water Copper Press Elbow Lugged FI No.15 W75",
+    "sku": "PI-001",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "water-copper-press",
+    "subcategoryLabel": "Water Copper Press",
+    "imageType": "copper",
+    "size": "15mm",
+    "isSpecial": true,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 39.67,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 46.81
+      },
+      {
+        "qty": "20+",
+        "price": 42.84
+      },
+      {
+        "qty": "100+",
+        "price": 39.67
+      }
+    ],
+    "image": "/images/products/pipe-fittings/water-copper-press/Water-Copper-Press-Elbow-Lugged-FI-No.15-W75.jpg",
+    "images": [
+      "/images/products/pipe-fittings/water-copper-press/Water-Copper-Press-Elbow-Lugged-FI-No.15-W75.jpg",
+      "/images/products/pipe-fittings/water-copper-press/Water-Copper-Press-Elbow-Lugged-FI-No.15-W75-2.jpg",
+      "/images/products/pipe-fittings/water-copper-press/Water-Copper-Press-Elbow-Lugged-FI-No.15-W75-3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Gas Copper Press Elbow Lugged MI",
+    "sku": "PI-002",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "gas-copper-press",
+    "subcategoryLabel": "Gas Copper Press",
+    "imageType": "copper",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 19.12,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 22.56
+      },
+      {
+        "qty": "20+",
+        "price": 20.65
+      },
+      {
+        "qty": "100+",
+        "price": 19.12
+      }
+    ],
+    "image": "/images/products/pipe-fittings/gas-copper-press/Gas-Copper-Press-Elbow-Lugged-MI.png"
+  },
+  {
+    "id": 3,
+    "name": "Copper Press Elbow 90 deg SC x SC High Temp",
+    "sku": "PI-003",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "high-temp-copper-press",
+    "subcategoryLabel": "High Temp Copper Press",
+    "imageType": "copper",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 78.53,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 92.67
+      },
+      {
+        "qty": "20+",
+        "price": 84.81
+      },
+      {
+        "qty": "100+",
+        "price": 78.53
+      }
+    ],
+    "image": "/images/products/pipe-fittings/high-temp-copper-press/Copper-Press-Elbow-90-deg-SC-x-SC-High-Temp.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Capillary Elbow Brass Lugged 15C 15mm MI Extended 95mm",
+    "sku": "PI-004",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "copper-capilary",
+    "subcategoryLabel": "Copper Capilary",
+    "imageType": "copper",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 9.81,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 11.58
+      },
+      {
+        "qty": "20+",
+        "price": 10.59
+      },
+      {
+        "qty": "100+",
+        "price": 9.81
+      }
+    ],
+    "image": "/images/products/pipe-fittings/copper-capilary/Capillary-Elbow-Brass-Lugged-15C-15mm-MI-Extended-95mm.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Copper Coil 15mm x 18m",
+    "sku": "PI-005",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "copper-coils",
+    "subcategoryLabel": "Copper Coils",
+    "imageType": "copper",
+    "size": "15mm x 18m",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 64.93,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 76.62
+      },
+      {
+        "qty": "20+",
+        "price": 70.12
+      },
+      {
+        "qty": "100+",
+        "price": 64.93
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Brass Hex Nipple 15mm",
+    "sku": "PI-006",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "screwed",
+    "subcategoryLabel": "Screwed",
+    "imageType": "copper",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 44.69,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 52.73
+      },
+      {
+        "qty": "20+",
+        "price": 48.27
+      },
+      {
+        "qty": "100+",
+        "price": 44.69
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Nylon Olive 15mm Compression",
+    "sku": "PI-007",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "nylon-olive",
+    "subcategoryLabel": "Nylon Olive",
+    "imageType": "fitting",
+    "size": "15mm",
+    "isSpecial": true,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 8.09,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 9.55
+      },
+      {
+        "qty": "20+",
+        "price": 8.74
+      },
+      {
+        "qty": "100+",
+        "price": 8.09
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Copper Olive 15mm Compression",
+    "sku": "PI-008",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "copper-olive",
+    "subcategoryLabel": "Copper Olive",
+    "imageType": "copper",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 61.53,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 72.61
+      },
+      {
+        "qty": "20+",
+        "price": 66.45
+      },
+      {
+        "qty": "100+",
+        "price": 61.53
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Flared Compression Nut 15mm",
+    "sku": "PI-009",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "flared-compression",
+    "subcategoryLabel": "Flared Compression",
+    "imageType": "fitting",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 5.66,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 6.68
+      },
+      {
+        "qty": "20+",
+        "price": 6.11
+      },
+      {
+        "qty": "100+",
+        "price": 5.66
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "DWV Bend PVC F F 45 Degree",
+    "sku": "PI-010",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "dwv-fittings",
+    "subcategoryLabel": "DWV Fittings",
+    "imageType": "pvc",
+    "size": "50mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 52.73,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 62.22
+      },
+      {
+        "qty": "20+",
+        "price": 56.95
+      },
+      {
+        "qty": "100+",
+        "price": 52.73
+      }
+    ],
+    "image": "/images/products/pipe-fittings/dwv-fittings/DWV-Bend-PVC-F-F-45-Degree.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Caroma Combination S & P Trap 50mm",
+    "sku": "PI-011",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "traps-wastes-grates",
+    "subcategoryLabel": "Traps, Wastes & Grates",
+    "imageType": "fitting",
+    "size": "40mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 9.51,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 11.22
+      },
+      {
+        "qty": "20+",
+        "price": 10.27
+      },
+      {
+        "qty": "100+",
+        "price": 9.51
+      }
+    ],
+    "image": "/images/products/pipe-fittings/traps-wastes-grates/Caroma-Combination-S-&-P-Trap-50mm.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Rubber Joiner 100mm",
+    "sku": "PI-012",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "repairs-expansion-rubber-joiners",
+    "subcategoryLabel": "Repairs, Expansion & Rubber Joiners",
+    "imageType": "rubber",
+    "size": "100mm",
+    "isSpecial": false,
+    "isClearance": true,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 11.98,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 14.14
+      },
+      {
+        "qty": "20+",
+        "price": 12.94
+      },
+      {
+        "qty": "100+",
+        "price": 11.98
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Water Ball Valve Loose Nut x FI Butterfly Handle",
+    "sku": "VA-013",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "ball-valves",
+    "subcategoryLabel": "Ball Valves",
+    "imageType": "valve",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 51.89,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 61.23
+      },
+      {
+        "qty": "20+",
+        "price": 56.04
+      },
+      {
+        "qty": "100+",
+        "price": 51.89
+      }
+    ],
+    "image": "/images/products/valves/ball-valves/Water-Ball-Valve-Loose-Nut-x-FI-Butterfly-Handle.jpg"
+  },
+  {
+    "id": 14,
+    "name": "AVG Thermostatic Mixing Valve 15mm",
+    "sku": "VA-014",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "tmv-tempering",
+    "subcategoryLabel": "TMV & Tempering",
+    "imageType": "valve",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 160.67,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 189.59
+      },
+      {
+        "qty": "20+",
+        "price": 173.52
+      },
+      {
+        "qty": "100+",
+        "price": 160.67
+      }
+    ],
+    "image": "/images/products/valves/tmv-tempering/AVG-Thermostatic-Mixing-Valve-15mm.jpg"
+  },
+  {
+    "id": 15,
+    "name": "15mm AVG Press & Temp Relief Valve (HT55)",
+    "sku": "VA-015",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "ptr-expansion-control",
+    "subcategoryLabel": "PTR & Expansion Control",
+    "imageType": "valve",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": false,
+    "featured": false,
+    "priceFrom": 15.92,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 18.79
+      },
+      {
+        "qty": "20+",
+        "price": 17.19
+      },
+      {
+        "qty": "100+",
+        "price": 15.92
+      }
+    ],
+    "image": "/images/products/valves/ptr-expansion-control/15mm-AVG-Press-&-Temp-Relief-Valve-(HT55).jpg"
+  },
+  {
+    "id": 16,
+    "name": "15mm CxC Duo Combination Non Return and Ball Valve",
+    "sku": "VA-016",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "duo-trio-valves",
+    "subcategoryLabel": "Duo & Trio Valves",
+    "imageType": "valve",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 27.88,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 32.9
+      },
+      {
+        "qty": "20+",
+        "price": 30.11
+      },
+      {
+        "qty": "100+",
+        "price": 27.88
+      }
+    ],
+    "image": "/images/products/valves/duo-trio-valves/15mm-CxC-Duo-Combination-Non-Return-and-Ball-Valve.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Mini Stop Tap 15mm",
+    "sku": "VA-017",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "stop-taps",
+    "subcategoryLabel": "Stop Taps",
+    "imageType": "valve",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 75.63,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 89.24
+      },
+      {
+        "qty": "20+",
+        "price": 81.68
+      },
+      {
+        "qty": "100+",
+        "price": 75.63
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Whitehall Easy Clean Jumper Valve Bath Set Chrome Plated",
+    "sku": "TA-018",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "jumper-valve-tapware",
+    "subcategoryLabel": "Jumper Valve Tapware",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": true,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 113.47,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 133.89
+      },
+      {
+        "qty": "20+",
+        "price": 122.55
+      },
+      {
+        "qty": "100+",
+        "price": 113.47
+      }
+    ],
+    "image": "/images/products/tapware/jumper-valve-tapware/Whitehall-Easy-Clean-Jumper-Valve-Bath-Set-Chrome-Plated.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Whitehall Basin Top Assembly (Pair) Ceramic Disc",
+    "sku": "TA-019",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "ceramic-disc-tapware",
+    "subcategoryLabel": "Ceramic Disc Tapware",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 69.82,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 82.39
+      },
+      {
+        "qty": "20+",
+        "price": 75.41
+      },
+      {
+        "qty": "100+",
+        "price": 69.82
+      }
+    ],
+    "image": "/images/products/tapware/ceramic-disc-tapware/Whitehall-Basin-Top-Assembly-(Pair)-Ceramic Disc.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Forge Gooseneck Sink Mixer Chrome 15 Year Warranty",
+    "sku": "TA-020",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "mixer-taps",
+    "subcategoryLabel": "Mixer Taps",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 48.37,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 57.08
+      },
+      {
+        "qty": "20+",
+        "price": 52.24
+      },
+      {
+        "qty": "100+",
+        "price": 48.37
+      }
+    ],
+    "image": "/images/products/tapware/mixer-taps/Forge-Gooseneck-Sink-Mixer-Chrome-15-Year-Warranty.png"
+  },
+  {
+    "id": 21,
+    "name": "Dual Isolation Stop 15mm/20mm Chrome Plated Modular",
+    "sku": "TA-021",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "stop-taps-tapware",
+    "subcategoryLabel": "Stop Taps",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 117.78,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 138.98
+      },
+      {
+        "qty": "20+",
+        "price": 127.2
+      },
+      {
+        "qty": "100+",
+        "price": 117.78
+      }
+    ],
+    "image": "/images/products/tapware/stop-taps-tapware/Dual-Isolation-Stop-15mm_20mm-Chrome-Plated-Modular.jpg"
+  },
+  {
+    "id": 22,
+    "name": "2 Part Universal Pop Up Waste 32mmx40mm MI",
+    "sku": "TA-022",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "plug-wastes",
+    "subcategoryLabel": "Plug & Wastes",
+    "imageType": "tapware",
+    "size": "32mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 6.72,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 7.93
+      },
+      {
+        "qty": "20+",
+        "price": 7.26
+      },
+      {
+        "qty": "100+",
+        "price": 6.72
+      }
+    ],
+    "image": "/images/products/tapware/plug-wastes/2-Part-Universal-Pop-Up-Waste-32mmx40mm-MI.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Stand Off Bracket Stainless Steel",
+    "sku": "AC-023",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "brackets-saddles",
+    "subcategoryLabel": "Brackets & Saddles",
+    "imageType": "accessory",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 103.35,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 121.95
+      },
+      {
+        "qty": "20+",
+        "price": 111.62
+      },
+      {
+        "qty": "100+",
+        "price": 103.35
+      }
+    ],
+    "image": "/images/products/accessories/brackets-saddles/Stand-Off-Bracket-Stainless-Steel.jpg"
+  },
+  {
+    "id": 24,
+    "name": "PEX Clip Closed Black Twist Nail",
+    "sku": "AC-024",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "pex-clips-accessories",
+    "subcategoryLabel": "PEX Clips",
+    "imageType": "accessory",
+    "size": "16mm",
+    "isSpecial": false,
+    "isClearance": true,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 35.58,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 41.98
+      },
+      {
+        "qty": "20+",
+        "price": 38.43
+      },
+      {
+        "qty": "100+",
+        "price": 35.58
+      }
+    ],
+    "image": "/images/products/accessories/pex-clips-accessories/PEX-Clip-Closed-Black-Twist-Nail.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Geberit FORS Cistern Bottom Inlet Valve 1 2",
+    "sku": "AC-025",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "toilet-spares",
+    "subcategoryLabel": "Toilet Spares",
+    "imageType": "accessory",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 18.34,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 21.64
+      },
+      {
+        "qty": "20+",
+        "price": 19.81
+      },
+      {
+        "qty": "100+",
+        "price": 18.34
+      }
+    ],
+    "image": "/images/products/accessories/toilet-spares/Geberit-FORS-Cistern-Bottom-Inlet-Valve-1-2.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Flexi Flange Cupboard Cover Plate Rectangle 170mm 115mm White 40mm to 60mm 5 Pack",
+    "sku": "AC-026",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "cover-plates",
+    "subcategoryLabel": "Cover Plates",
+    "imageType": "accessory",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 15.2,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 17.94
+      },
+      {
+        "qty": "20+",
+        "price": 16.42
+      },
+      {
+        "qty": "100+",
+        "price": 15.2
+      }
+    ],
+    "image": "/images/products/accessories/cover-plates/Flexi-Flange-Cupboard-Cover-Plate-Rectangle-170mm-115mm-White-40mm-to-60mm-5 Pack.png"
+  },
+  {
+    "id": 27,
+    "name": "Double Interlocked Flexible Shower Hose 1500mm",
+    "sku": "AC-027",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "water-flexible-hoses",
+    "subcategoryLabel": "Water Flexible Hoses",
+    "imageType": "accessory",
+    "size": "300mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 37.86,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 44.67
+      },
+      {
+        "qty": "20+",
+        "price": 40.89
+      },
+      {
+        "qty": "100+",
+        "price": 37.86
+      }
+    ],
+    "image": "/images/products/accessories/water-flexible-hoses/Double-Interlocked-Flexible-Shower-Hose-1500mm.jpg"
+  },
+  {
+    "id": 28,
+    "name": "19mm Flexible Gas Hose Stainless Steel 20mm 3 4 FC 20mm 3 4 FC",
+    "sku": "AC-028",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "gas-flexible-hoses",
+    "subcategoryLabel": "Gas Flexible Hoses",
+    "imageType": "accessory",
+    "size": "600mm",
+    "isSpecial": true,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 98.01,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 115.65
+      },
+      {
+        "qty": "20+",
+        "price": 105.85
+      },
+      {
+        "qty": "100+",
+        "price": 98.01
+      }
+    ],
+    "image": "/images/products/accessories/gas-flexible-hoses/19mm-Flexible-Gas-Hose-Stainless-Steel-20mm-3-4-FC-20mm-3-4-FC.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Hot Water Unit Duo Valve Kit",
+    "sku": "AC-029",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "hot-water-units",
+    "subcategoryLabel": "Hot Water Units",
+    "imageType": "accessory",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 171.32,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 191.88
+      },
+      {
+        "qty": "5+",
+        "price": 179.89
+      },
+      {
+        "qty": "10+",
+        "price": 171.32
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "WaterBoy Jet Pump Pressure System K Stainless Steel 0.75kW, 240V with inbuilt Press Control",
+    "sku": "PU-030",
+    "category": "pumps",
+    "categoryLabel": "Pumps",
+    "subcategory": "pressure-pumps",
+    "subcategoryLabel": "Pressure Pumps",
+    "imageType": "pump",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 548.64,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 614.48
+      },
+      {
+        "qty": "5+",
+        "price": 576.07
+      },
+      {
+        "qty": "10+",
+        "price": 548.64
+      }
+    ],
+    "image": "/images/products/pumps/pressure-pumps/WaterBoy-Jet-Pump-Pressure-System-K-Stainless-Steel-0.75kW,-240V-with-inbuilt-Press-Control.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Bromic Waterboy 300L/min Vortex Submersible Pump",
+    "sku": "PU-031",
+    "category": "pumps",
+    "categoryLabel": "Pumps",
+    "subcategory": "drainage-pumps",
+    "subcategoryLabel": "Drainage Pumps",
+    "imageType": "pump",
+    "size": "400W",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 273.28,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 306.07
+      },
+      {
+        "qty": "5+",
+        "price": 286.94
+      },
+      {
+        "qty": "10+",
+        "price": 273.28
+      }
+    ],
+    "image": "/images/products/pumps/drainage-pumps/Bromic-Waterboy-300L_min-Vortex-Submersible-Pump.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Bromic Waterboy 250L/min Grinder Submersible Pump",
+    "sku": "PU-032",
+    "category": "pumps",
+    "categoryLabel": "Pumps",
+    "subcategory": "wastewater-pumps",
+    "subcategoryLabel": "Wastewater Pumps",
+    "imageType": "pump",
+    "size": "750W",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 544.87,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 610.25
+      },
+      {
+        "qty": "5+",
+        "price": 572.11
+      },
+      {
+        "qty": "10+",
+        "price": 544.87
+      }
+    ],
+    "image": "/images/products/pumps/wastewater-pumps/Bromic-Waterboy-250L_min-Grinder-Submersible-Pump.jpg"
+  },
+  {
+    "id": 33,
+    "name": "20mm Stainless Steel Hot Water Circulation Pump 240v3 Speed c/w Unions",
+    "sku": "PU-033",
+    "category": "pumps",
+    "categoryLabel": "Pumps",
+    "subcategory": "hot-water-circulators",
+    "subcategoryLabel": "Hot Water Circulators",
+    "imageType": "pump",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 253.95,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 284.42
+      },
+      {
+        "qty": "5+",
+        "price": 266.65
+      },
+      {
+        "qty": "10+",
+        "price": 253.95
+      }
+    ],
+    "image": "/images/products/pumps/hot-water-circulators/20mm-Stainless-Steel-Hot-Water-Circulation-Pump-240v3-Speed-c_w-Unions.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Hex Head Drill Point Screw 10Gx25mm 1000 Pack",
+    "sku": "FI-034",
+    "category": "fixings",
+    "categoryLabel": "Fixings",
+    "subcategory": "screwz",
+    "subcategoryLabel": "Screwz",
+    "imageType": "fixing",
+    "size": "10g x 25mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": false,
+    "featured": false,
+    "priceFrom": 64.96,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 76.65
+      },
+      {
+        "qty": "20+",
+        "price": 70.16
+      },
+      {
+        "qty": "100+",
+        "price": 64.96
+      }
+    ],
+    "image": "/images/products/fixings/screws/Hex-Head-Drill-Point-Screw-10Gx25mm-1000-Pack.jpg"
+  },
+  {
+    "id": 35,
+    "name": "PEX Nail Clip 16mm",
+    "sku": "FI-035",
+    "category": "fixings",
+    "categoryLabel": "Fixings",
+    "subcategory": "pex-clips-fixings",
+    "subcategoryLabel": "PEX Clips",
+    "imageType": "fixing",
+    "size": "16mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 8.65,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 10.21
+      },
+      {
+        "qty": "20+",
+        "price": 9.34
+      },
+      {
+        "qty": "100+",
+        "price": 8.65
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Galvanised Saddle 15mm",
+    "sku": "FI-036",
+    "category": "fixings",
+    "categoryLabel": "Fixings",
+    "subcategory": "brackets-saddles-fixings",
+    "subcategoryLabel": "Brackets & Saddles",
+    "imageType": "fixing",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 25.61,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 30.22
+      },
+      {
+        "qty": "20+",
+        "price": 27.66
+      },
+      {
+        "qty": "100+",
+        "price": 25.61
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Wall Plugs 6x25mm Red 500 Pack",
+    "sku": "FI-037",
+    "category": "fixings",
+    "categoryLabel": "Fixings",
+    "subcategory": "masonry-wall-fixings",
+    "subcategoryLabel": "Masonry Wall Fixings",
+    "imageType": "fixing",
+    "size": "6mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 82.33,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 97.15
+      },
+      {
+        "qty": "20+",
+        "price": 88.92
+      },
+      {
+        "qty": "100+",
+        "price": 82.33
+      }
+    ],
+    "image": "/images/products/fixings/masonry-wall-fixings/Wall-Plugs-6x25mm-Red-500-Pack.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Metal Hollow Wall Anchor 100 Pack",
+    "sku": "FI-038",
+    "category": "fixings",
+    "categoryLabel": "Fixings",
+    "subcategory": "hollow-wall-fixings",
+    "subcategoryLabel": "Hollow Wall Fixings",
+    "imageType": "fixing",
+    "size": "10mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 52.23,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 61.63
+      },
+      {
+        "qty": "20+",
+        "price": 56.41
+      },
+      {
+        "qty": "100+",
+        "price": 52.23
+      }
+    ],
+    "image": "/images/products/fixings/hollow-wall-fixings/Metal-Hollow-Wall-Anchor-100-Pack.png"
+  },
+  {
+    "id": 39,
+    "name": "Black Cable Ties 140x2.5mm 100 Pack",
+    "sku": "FI-039",
+    "category": "fixings",
+    "categoryLabel": "Fixings",
+    "subcategory": "cable-ties",
+    "subcategoryLabel": "Cable Ties",
+    "imageType": "fixing",
+    "size": "200mm",
+    "isSpecial": true,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 38.68,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 45.64
+      },
+      {
+        "qty": "20+",
+        "price": 41.77
+      },
+      {
+        "qty": "100+",
+        "price": 38.68
+      }
+    ],
+    "image": "/images/products/fixings/cable-ties/Black-Cable-Ties-140x2.5mm-100-Pack.jpg"
+  },
+  {
+    "id": 40,
+    "name": "OX Pro PolyZip Flex Pipe Cutters",
+    "sku": "TO-040",
+    "category": "tools",
+    "categoryLabel": "Tools",
+    "subcategory": "hand-tools",
+    "subcategoryLabel": "Hand Tools",
+    "imageType": "tool",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 71.18,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 79.72
+      },
+      {
+        "qty": "5+",
+        "price": 74.74
+      },
+      {
+        "qty": "10+",
+        "price": 71.18
+      }
+    ],
+    "image": "/images/products/tools/hand-tools/OX-Pro-PolyZip-Flex-Pipe-Cutters.jpg"
+  },
+  {
+    "id": 41,
+    "name": "5.0x160mm SDS Plus German 2 Cutter Masonry Drill Bit",
+    "sku": "TO-041",
+    "category": "tools",
+    "categoryLabel": "Tools",
+    "subcategory": "sds-masonry-drills",
+    "subcategoryLabel": "SDS Masonry Drills",
+    "imageType": "tool",
+    "size": "6mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 55.06,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 61.67
+      },
+      {
+        "qty": "5+",
+        "price": 57.81
+      },
+      {
+        "qty": "10+",
+        "price": 55.06
+      }
+    ],
+    "image": "/images/products/tools/sds-masonry-drills/5.0x160mm-SDS-Plus-German-2-Cutter-Masonry-Drill-Bit.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Thunderzone PH2x100mm Impact Power Bit Tradepack (x10)",
+    "sku": "TO-042",
+    "category": "tools",
+    "categoryLabel": "Tools",
+    "subcategory": "drill-driver-bits",
+    "subcategoryLabel": "Drill & Driver Bits",
+    "imageType": "tool",
+    "size": "50mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 73.83,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 82.69
+      },
+      {
+        "qty": "5+",
+        "price": 77.52
+      },
+      {
+        "qty": "10+",
+        "price": 73.83
+      }
+    ],
+    "image": "/images/products/tools/drill-driver-bits/Thunderzone-PH2x100mm-Impact-Power-Bit-Tradepack-(x10).jpg"
+  },
+  {
+    "id": 43,
+    "name": "Cutting Disc 115x1.0mm Silver Series Metal Stainless Steel Trade 10 Pack",
+    "sku": "TO-043",
+    "category": "tools",
+    "categoryLabel": "Tools",
+    "subcategory": "cutting-blades",
+    "subcategoryLabel": "Cutting Blades",
+    "imageType": "tool",
+    "size": "125mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 27.58,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 30.89
+      },
+      {
+        "qty": "5+",
+        "price": 28.96
+      },
+      {
+        "qty": "10+",
+        "price": 27.58
+      }
+    ],
+    "image": "/images/products/tools/cutting-blades/Cutting-Disc-115x1.0mm-Silver-Series-Metal-Stainless-Steel-Trade-10-Pack.jpg"
+  },
+  {
+    "id": 44,
+    "name": "TurboBORE Spade Bit 25mm",
+    "sku": "TO-044",
+    "category": "tools",
+    "categoryLabel": "Tools",
+    "subcategory": "spade-auger-bits",
+    "subcategoryLabel": "Spade & Auger Bits",
+    "imageType": "tool",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 69.56,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 77.91
+      },
+      {
+        "qty": "5+",
+        "price": 73.04
+      },
+      {
+        "qty": "10+",
+        "price": 69.56
+      }
+    ],
+    "image": "/images/products/tools/spade-auger-bits/TurboBORE-Spade-Bit-25mm.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Bromic Test Plug",
+    "sku": "TO-045",
+    "category": "tools",
+    "categoryLabel": "Tools",
+    "subcategory": "testing-equipments",
+    "subcategoryLabel": "Testing Equipments",
+    "imageType": "tool",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": true,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 29.97,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 33.57
+      },
+      {
+        "qty": "5+",
+        "price": 31.47
+      },
+      {
+        "qty": "10+",
+        "price": 29.97
+      }
+    ],
+    "image": "/images/products/tools/testing-equipments/Bromic-Test-Plug.png"
+  },
+  {
+    "id": 46,
+    "name": "FulaSeal 770 Sanitary Silicone Sealant 300ml Translucent",
+    "sku": "CO-046",
+    "category": "consumables",
+    "categoryLabel": "Consumables",
+    "subcategory": "silicones",
+    "subcategoryLabel": "Silicones",
+    "imageType": "consumable",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 69.68,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 82.22
+      },
+      {
+        "qty": "20+",
+        "price": 75.25
+      },
+      {
+        "qty": "100+",
+        "price": 69.68
+      }
+    ],
+    "image": "/images/products/consumables/silicones/FulaSeal-770-Sanitary-Silicone-Sealant-300ml-Translucent.png"
+  },
+  {
+    "id": 47,
+    "name": "100mL Tube Loxeal Thread Sealant 58 11 Anaerobic Adhesive",
+    "sku": "CO-047",
+    "category": "consumables",
+    "categoryLabel": "Consumables",
+    "subcategory": "pipe-sealants",
+    "subcategoryLabel": "Pipe Sealants",
+    "imageType": "consumable",
+    "size": "50g",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 63.74,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 75.21
+      },
+      {
+        "qty": "20+",
+        "price": 68.84
+      },
+      {
+        "qty": "100+",
+        "price": 63.74
+      }
+    ],
+    "image": "/images/products/consumables/pipe-sealants/100mL-Tube-Loxeal-Thread-Sealant-58-11-Anaerobic-Adhesive.jpg"
+  },
+  {
+    "id": 48,
+    "name": "PTFE Tape White 12mm x 10M",
+    "sku": "CO-048",
+    "category": "consumables",
+    "categoryLabel": "Consumables",
+    "subcategory": "tape-adhesives",
+    "subcategoryLabel": "Tape & Adhesives",
+    "imageType": "consumable",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 104.45,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 123.25
+      },
+      {
+        "qty": "20+",
+        "price": 112.81
+      },
+      {
+        "qty": "100+",
+        "price": 104.45
+      }
+    ],
+    "image": "/images/products/consumables/tape-adhesives/PTFE-Tape-White-12mm-x-10M.jpg"
+  },
+  {
+    "id": 49,
+    "name": "OX Tuff Carbon Marking Pencil Leads 10 PCS",
+    "sku": "CO-049",
+    "category": "consumables",
+    "categoryLabel": "Consumables",
+    "subcategory": "paints-marking",
+    "subcategoryLabel": "Paints & Marking",
+    "imageType": "consumable",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 87.92,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 103.75
+      },
+      {
+        "qty": "20+",
+        "price": 94.95
+      },
+      {
+        "qty": "100+",
+        "price": 87.92
+      }
+    ],
+    "image": "/images/products/consumables/paints-marking/OX-Tuff-Carbon-Marking-Pencil-Leads-10-PCS.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Easyflo Silver Solder Brazing Flux 250G",
+    "sku": "CO-050",
+    "category": "consumables",
+    "categoryLabel": "Consumables",
+    "subcategory": "solder-flux",
+    "subcategoryLabel": "Solder & Flux",
+    "imageType": "consumable",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 35.39,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 41.76
+      },
+      {
+        "qty": "20+",
+        "price": 38.22
+      },
+      {
+        "qty": "100+",
+        "price": 35.39
+      }
+    ],
+    "image": "/images/products/consumables/solder-flux/Easyflo-Silver-Solder-Brazing-Flux-250G.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Black Nitrile Disposable Gloves 100 Pack",
+    "sku": "CO-051",
+    "category": "consumables",
+    "categoryLabel": "Consumables",
+    "subcategory": "ppe",
+    "subcategoryLabel": "PPE",
+    "imageType": "consumable",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 117.43,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 138.57
+      },
+      {
+        "qty": "20+",
+        "price": 126.82
+      },
+      {
+        "qty": "100+",
+        "price": 117.43
+      }
+    ],
+    "image": "/images/products/consumables/ppe/Black-Nitrile-Disposable-Gloves-100-Pack.png"
+  },
+  {
+    "id": 52,
+    "name": "Forge Cap Navy",
+    "sku": "CO-052",
+    "category": "consumables",
+    "categoryLabel": "Consumables",
+    "subcategory": "merchandise",
+    "subcategoryLabel": "Merchandise",
+    "imageType": "consumable",
+    "size": null,
+    "isSpecial": true,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 17.8,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 21.0
+      },
+      {
+        "qty": "20+",
+        "price": 19.22
+      },
+      {
+        "qty": "100+",
+        "price": 17.8
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Water Copper Press Tee",
+    "sku": "PI-053",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "water-copper-press",
+    "subcategoryLabel": "Water Copper Press",
+    "imageType": "copper",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 56.49,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 66.66
+      },
+      {
+        "qty": "20+",
+        "price": 61.01
+      },
+      {
+        "qty": "100+",
+        "price": 56.49
+      }
+    ],
+    "image": "/images/products/pipe-fittings/water-copper-press/Water-Copper-Press-Tee.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Water Copper Press Coupling",
+    "sku": "PI-054",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "water-copper-press",
+    "subcategoryLabel": "Water Copper Press",
+    "imageType": "copper",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 44.94,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 53.03
+      },
+      {
+        "qty": "20+",
+        "price": 48.54
+      },
+      {
+        "qty": "100+",
+        "price": 44.94
+      }
+    ],
+    "image": "/images/products/pipe-fittings/water-copper-press/Water-Copper-Press-Coupling.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Water Copper Press Elbow Lugged MI x 90mm No.19 W45",
+    "sku": "PI-055",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "water-copper-press",
+    "subcategoryLabel": "Water Copper Press",
+    "imageType": "copper",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 65.33,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 77.09
+      },
+      {
+        "qty": "20+",
+        "price": 70.56
+      },
+      {
+        "qty": "100+",
+        "price": 65.33
+      }
+    ],
+    "image": "/images/products/pipe-fittings/water-copper-press/Water-Copper-Press-Elbow-Lugged-MI-x-90mm-No.19-W45.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Copper Press Slip Coupling No.1SS Gas",
+    "sku": "PI-056",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "gas-copper-press",
+    "subcategoryLabel": "Gas Copper Press",
+    "imageType": "copper",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 6.14,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 7.25
+      },
+      {
+        "qty": "20+",
+        "price": 6.63
+      },
+      {
+        "qty": "100+",
+        "price": 6.14
+      }
+    ],
+    "image": "/images/products/pipe-fittings/gas-copper-press/Copper-Press-Slip-Coupling-No.1SS-Gas.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Winged Capillary Connector Brass 15mm MI",
+    "sku": "PI-057",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "copper-capilary",
+    "subcategoryLabel": "Copper Capilary",
+    "imageType": "copper",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 80.2,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 94.64
+      },
+      {
+        "qty": "20+",
+        "price": 86.62
+      },
+      {
+        "qty": "100+",
+        "price": 80.2
+      }
+    ],
+    "image": "/images/products/pipe-fittings/copper-capilary/Winged-Capillary-Connector-Brass-15mm-MI.jpg"
+  },
+  {
+    "id": 58,
+    "name": "Brass Bush MI x FI 20mm x 15mm",
+    "sku": "PI-058",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "screwed",
+    "subcategoryLabel": "Screwed",
+    "imageType": "copper",
+    "size": "20mm x 15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": false,
+    "featured": false,
+    "priceFrom": 91.57,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 108.05
+      },
+      {
+        "qty": "20+",
+        "price": 98.9
+      },
+      {
+        "qty": "100+",
+        "price": 91.57
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "DWV Bend PVC M F 88 Degree",
+    "sku": "PI-059",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "dwv-fittings",
+    "subcategoryLabel": "DWV Fittings",
+    "imageType": "pvc",
+    "size": "100mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 69.37,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 81.86
+      },
+      {
+        "qty": "20+",
+        "price": 74.92
+      },
+      {
+        "qty": "100+",
+        "price": 69.37
+      }
+    ],
+    "image": "/images/products/pipe-fittings/dwv-fittings/DWV-Bend-PVC-M-F-88-Degree.jpg"
+  },
+  {
+    "id": 60,
+    "name": "Standard P Trap 40mm DWV",
+    "sku": "PI-060",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "traps-wastes-grates",
+    "subcategoryLabel": "Traps, Wastes & Grates",
+    "imageType": "pvc",
+    "size": "40mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 105.15,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 124.08
+      },
+      {
+        "qty": "20+",
+        "price": 113.56
+      },
+      {
+        "qty": "100+",
+        "price": 105.15
+      }
+    ],
+    "image": "/images/products/pipe-fittings/traps-wastes-grates/Standard-P-Trap-40mm-DWV.jpg"
+  },
+  {
+    "id": 61,
+    "name": "Expansion Repair Coupling 50mm",
+    "sku": "PI-061",
+    "category": "pipe-fittings",
+    "categoryLabel": "Pipe & Fittings",
+    "subcategory": "repairs-expansion-rubber-joiners",
+    "subcategoryLabel": "Repairs, Expansion & Rubber Joiners",
+    "imageType": "fitting",
+    "size": "50mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 38.45,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 45.37
+      },
+      {
+        "qty": "20+",
+        "price": 41.53
+      },
+      {
+        "qty": "100+",
+        "price": 38.45
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Gas Ball Valves FI xMI Butterfly Handle AGA Approved",
+    "sku": "VA-062",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "ball-valves",
+    "subcategoryLabel": "Ball Valves",
+    "imageType": "valve",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 82.87,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 97.79
+      },
+      {
+        "qty": "20+",
+        "price": 89.5
+      },
+      {
+        "qty": "100+",
+        "price": 82.87
+      }
+    ],
+    "image": "/images/products/valves/ball-valves/Gas-Ball-Valves-FI-xMI-Butterfly-Handle-AGA-Approved.jpg"
+  },
+  {
+    "id": 63,
+    "name": "AVG Thermostatic Mixing Valve 15mm Plumbed in SS Recessed Wall Box",
+    "sku": "VA-063",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "tmv-tempering",
+    "subcategoryLabel": "TMV & Tempering",
+    "imageType": "valve",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 203.91,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 240.61
+      },
+      {
+        "qty": "20+",
+        "price": 220.22
+      },
+      {
+        "qty": "100+",
+        "price": 203.91
+      }
+    ],
+    "image": "/images/products/valves/tmv-tempering/AVG-Thermostatic-Mixing-Valve-15mm-Plumbed-in-SS-Recessed-Wall-Box.jpg"
+  },
+  {
+    "id": 64,
+    "name": "15mm AVG Cold Water Expansion Control Valve",
+    "sku": "VA-064",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "ptr-expansion-control",
+    "subcategoryLabel": "PTR & Expansion Control",
+    "imageType": "valve",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 95.35,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 112.51
+      },
+      {
+        "qty": "20+",
+        "price": 102.98
+      },
+      {
+        "qty": "100+",
+        "price": 95.35
+      }
+    ],
+    "image": "/images/products/valves/ptr-expansion-control/15mm-AVG-Cold-Water-Expansion-Control-Valve.jpg"
+  },
+  {
+    "id": 65,
+    "name": "AVG Trio Combination Non Return, Ball Valve & Screen Filter 15mm FIxFI",
+    "sku": "VA-065",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "duo-trio-valves",
+    "subcategoryLabel": "Duo & Trio Valves",
+    "imageType": "valve",
+    "size": "15mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 70.94,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 83.71
+      },
+      {
+        "qty": "20+",
+        "price": 76.62
+      },
+      {
+        "qty": "100+",
+        "price": 70.94
+      }
+    ],
+    "image": "/images/products/valves/duo-trio-valves/AVG-Trio-Combination-Non-Return,-Ball-Valve-&-Screen-Filter-15mm-FIxFI.jpg"
+  },
+  {
+    "id": 66,
+    "name": "Washing Machine Stop Tap",
+    "sku": "VA-066",
+    "category": "valves",
+    "categoryLabel": "Valves",
+    "subcategory": "stop-taps",
+    "subcategoryLabel": "Stop Taps",
+    "imageType": "valve",
+    "size": null,
+    "isSpecial": true,
+    "isClearance": false,
+    "inStock": true,
+    "featured": true,
+    "priceFrom": 70.86,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 83.61
+      },
+      {
+        "qty": "20+",
+        "price": 76.53
+      },
+      {
+        "qty": "100+",
+        "price": 70.86
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Whitehall Wall Top Assembly (Pair) Chrome Plated",
+    "sku": "TA-067",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "jumper-valve-tapware",
+    "subcategoryLabel": "Jumper Valve Tapware",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 55.08,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 64.99
+      },
+      {
+        "qty": "20+",
+        "price": 59.49
+      },
+      {
+        "qty": "100+",
+        "price": 55.08
+      }
+    ],
+    "image": "/images/products/tapware/jumper-valve-tapware/Whitehall-Wall-Top-Assembly-(Pair)-Chrome-Plated.jpg"
+  },
+  {
+    "id": 68,
+    "name": "Whitehall Wall Top Assembly (Pair) 1/2 Turn Ceramic Disc",
+    "sku": "TA-068",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "ceramic-disc-tapware",
+    "subcategoryLabel": "Ceramic Disc Tapware",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 36.73,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 43.34
+      },
+      {
+        "qty": "20+",
+        "price": 39.67
+      },
+      {
+        "qty": "100+",
+        "price": 36.73
+      }
+    ],
+    "image": "/images/products/tapware/ceramic-disc-tapware/Whitehall-Wall-Top-Assembly-(Pair)-1_2-Turn-Ceramic-Disc.jpg"
+  },
+  {
+    "id": 69,
+    "name": "Forge Basin Mixer Fixed Chrome 15 Year Warranty",
+    "sku": "TA-069",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "mixer-taps",
+    "subcategoryLabel": "Mixer Taps",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 73.72,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 86.99
+      },
+      {
+        "qty": "20+",
+        "price": 79.62
+      },
+      {
+        "qty": "100+",
+        "price": 73.72
+      }
+    ],
+    "image": "/images/products/tapware/mixer-taps/Forge-Basin-Mixer-Fixed-Chrome-15-Year-Warranty.png"
+  },
+  {
+    "id": 70,
+    "name": "Mini Cistern Stop 15mm Jumper Valve Chrome Plated",
+    "sku": "TA-070",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "stop-taps-tapware",
+    "subcategoryLabel": "Stop Taps",
+    "imageType": "tapware",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 64.52,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 76.13
+      },
+      {
+        "qty": "20+",
+        "price": 69.68
+      },
+      {
+        "qty": "100+",
+        "price": 64.52
+      }
+    ],
+    "image": "/images/products/tapware/stop-taps-tapware/Mini-Cistern-Stop-15mm-Jumper-Valve-Chrome-Plated.jpg"
+  },
+  {
+    "id": 71,
+    "name": "Plug and Waste 32mm Plastic White",
+    "sku": "TA-071",
+    "category": "tapware",
+    "categoryLabel": "Tapware",
+    "subcategory": "plug-wastes",
+    "subcategoryLabel": "Plug & Wastes",
+    "imageType": "tapware",
+    "size": "90mm",
+    "isSpecial": false,
+    "isClearance": true,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 93.15,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 109.92
+      },
+      {
+        "qty": "20+",
+        "price": 100.6
+      },
+      {
+        "qty": "100+",
+        "price": 93.15
+      }
+    ],
+    "image": "/images/products/tapware/plug-wastes/Plug-and-Waste-32mm-Plastic-White.jpg"
+  },
+  {
+    "id": 72,
+    "name": "Welded Nut Stand Off Bracket Galvanised M10",
+    "sku": "AC-072",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "brackets-saddles",
+    "subcategoryLabel": "Brackets & Saddles",
+    "imageType": "accessory",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 90.62,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 106.93
+      },
+      {
+        "qty": "20+",
+        "price": 97.87
+      },
+      {
+        "qty": "100+",
+        "price": 90.62
+      }
+    ],
+    "image": "/images/products/accessories/brackets-saddles/Welded-Nut-Stand-Off-Bracket-Galvanised-M10.jpg"
+  },
+  {
+    "id": 73,
+    "name": "Double Banga Pex Clip Black 16 20mm Twist Nail",
+    "sku": "AC-073",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "pex-clips-accessories",
+    "subcategoryLabel": "PEX Clips",
+    "imageType": "accessory",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": false,
+    "featured": false,
+    "priceFrom": 70.98,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 83.76
+      },
+      {
+        "qty": "20+",
+        "price": 76.66
+      },
+      {
+        "qty": "100+",
+        "price": 70.98
+      }
+    ],
+    "image": "/images/products/accessories/pex-clips-accessories/Double-Banga-Pex-Clip-Black-16-20mm-Twist-Nail.png"
+  },
+  {
+    "id": 74,
+    "name": "Fluidmaster Universal Dual Flush Valve Wall Mounted Tanks",
+    "sku": "AC-074",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "toilet-spares",
+    "subcategoryLabel": "Toilet Spares",
+    "imageType": "accessory",
+    "size": null,
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 68.87,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 81.27
+      },
+      {
+        "qty": "20+",
+        "price": 74.38
+      },
+      {
+        "qty": "100+",
+        "price": 68.87
+      }
+    ],
+    "image": "/images/products/accessories/toilet-spares/Fluidmaster-Universal-Dual-Flush-Valve-Wall-Mounted-Tanks.png"
+  },
+  {
+    "id": 75,
+    "name": "Flexi Flange Cupboard Cover Plate Round White 40mm to 60mm 5 Pack",
+    "sku": "AC-075",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "subcategory": "cover-plates",
+    "subcategoryLabel": "Cover Plates",
+    "imageType": "accessory",
+    "size": "20mm",
+    "isSpecial": false,
+    "isClearance": false,
+    "inStock": true,
+    "featured": false,
+    "priceFrom": 53.42,
+    "tiers": [
+      {
+        "qty": "1+",
+        "price": 63.04
+      },
+      {
+        "qty": "20+",
+        "price": 57.69
+      },
+      {
+        "qty": "100+",
+        "price": 53.42
+      }
+    ],
+    "image": "/images/products/accessories/cover-plates/Flexi-Flange-Cupboard-Cover-Plate-Round-White-40mm-to-60mm-5 Pack.jpg"
+  },
+  {
+    "id": 76,
+    "name": "$1,000 Flight Centre Gift Card",
+    "sku": "LP-076",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "gift-cards",
+    "subcategoryLabel": "Gift Cards",
+    "size": "",
+    "priceFrom": 1000,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 1000
+      }
+    ],
+    "points": 100000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "gift"
+  },
+  {
+    "id": 77,
+    "name": "Dyson-Style Cordless Vacuum Cleaner",
+    "sku": "LP-077",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "homeware",
+    "subcategoryLabel": "Homeware",
+    "size": "",
+    "priceFrom": 150,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 150
+      }
+    ],
+    "points": 15000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "homeware"
+  },
+  {
+    "id": 78,
+    "name": "Premium Camping Chair Set",
+    "sku": "LP-078",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "camping-gear",
+    "subcategoryLabel": "Camping Gear",
+    "size": "2 Pack",
+    "priceFrom": 120,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 120
+      }
+    ],
+    "points": 12000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 79,
+    "name": "Portable BBQ Grill",
+    "sku": "LP-079",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "outdoor-gear",
+    "subcategoryLabel": "Outdoor Gear",
+    "size": "",
+    "priceFrom": 220,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 220
+      }
+    ],
+    "points": 22000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 80,
+    "name": "YETI-Style Cooler Box",
+    "sku": "LP-080",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "camping-gear",
+    "subcategoryLabel": "Camping Gear",
+    "size": "45L",
+    "priceFrom": 350,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 350
+      }
+    ],
+    "points": 35000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 81,
+    "name": "Bluetooth Jobsite Speaker",
+    "sku": "LP-081",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "trade-rewards",
+    "subcategoryLabel": "Trade Rewards",
+    "size": "",
+    "priceFrom": 180,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 180
+      }
+    ],
+    "points": 18000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "tool"
+  },
+  {
+    "id": 82,
+    "name": "Milwaukee-Style Tool Bag",
+    "sku": "LP-082",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "bonus-tools",
+    "subcategoryLabel": "Bonus Tools",
+    "size": "",
+    "priceFrom": 95,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 95
+      }
+    ],
+    "points": 9500,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "tool"
+  },
+  {
+    "id": 83,
+    "name": "Forge Trade Hoodie",
+    "sku": "LP-083",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "forge-merchandise",
+    "subcategoryLabel": "Forge Merchandise",
+    "size": "M / L / XL / XXL",
+    "priceFrom": 80,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 80
+      }
+    ],
+    "points": 8000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "merch"
+  },
+  {
+    "id": 84,
+    "name": "Air Fryer Oven",
+    "sku": "LP-084",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "homeware",
+    "subcategoryLabel": "Homeware",
+    "size": "10L",
+    "priceFrom": 130,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 130
+      }
+    ],
+    "points": 13000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "homeware"
+  },
+  {
+    "id": 85,
+    "name": "$250 Bunnings Gift Card",
+    "sku": "LP-085",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "gift-cards",
+    "subcategoryLabel": "Gift Cards",
+    "size": "",
+    "priceFrom": 250,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 250
+      }
+    ],
+    "points": 25000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "gift"
+  },
+  {
+    "id": 86,
+    "name": "Forge Trucker Cap",
+    "sku": "LP-086",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "forge-merchandise",
+    "subcategoryLabel": "Forge Merchandise",
+    "size": "One Size",
+    "priceFrom": 35,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 35
+      }
+    ],
+    "points": 3500,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "merch"
+  },
+  {
+    "id": 87,
+    "name": "Forge Work Socks 5 Pack",
+    "sku": "LP-087",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "forge-merchandise",
+    "subcategoryLabel": "Forge Merchandise",
+    "size": "5 Pack",
+    "priceFrom": 50,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 50
+      }
+    ],
+    "points": 5000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "merch"
+  },
+  {
+    "id": 88,
+    "name": "Forge Polo Shirt",
+    "sku": "LP-088",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "forge-merchandise",
+    "subcategoryLabel": "Forge Merchandise",
+    "size": "M / L / XL / XXL",
+    "priceFrom": 65,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 65
+      }
+    ],
+    "points": 6500,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "merch"
+  },
+  {
+    "id": 89,
+    "name": "Fuel Gift Card",
+    "sku": "LP-089",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "trade-rewards",
+    "subcategoryLabel": "Trade Rewards",
+    "size": "$100 Value",
+    "priceFrom": 100,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 100
+      }
+    ],
+    "points": 10000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "gift"
+  },
+  {
+    "id": 90,
+    "name": "Uber Eats Gift Card",
+    "sku": "LP-090",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "trade-rewards",
+    "subcategoryLabel": "Trade Rewards",
+    "size": "$150 Value",
+    "priceFrom": 150,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 150
+      }
+    ],
+    "points": 15000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "gift"
+  },
+  {
+    "id": 91,
+    "name": "Weekend Movie & Dinner Voucher",
+    "sku": "LP-091",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "trade-rewards",
+    "subcategoryLabel": "Trade Rewards",
+    "size": "$200 Value",
+    "priceFrom": 200,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 200
+      }
+    ],
+    "points": 20000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "gift"
+  },
+  {
+    "id": 92,
+    "name": "Compact Cordless Drill Kit",
+    "sku": "LP-092",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "bonus-tools",
+    "subcategoryLabel": "Bonus Tools",
+    "size": "18V Kit",
+    "priceFrom": 240,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 240
+      }
+    ],
+    "points": 24000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "tool"
+  },
+  {
+    "id": 93,
+    "name": "Rechargeable LED Work Light",
+    "sku": "LP-093",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "bonus-tools",
+    "subcategoryLabel": "Bonus Tools",
+    "size": "Portable",
+    "priceFrom": 75,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 75
+      }
+    ],
+    "points": 7500,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "tool"
+  },
+  {
+    "id": 94,
+    "name": "Premium Socket Set",
+    "sku": "LP-094",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "bonus-tools",
+    "subcategoryLabel": "Bonus Tools",
+    "size": "40 Piece",
+    "priceFrom": 110,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 110
+      }
+    ],
+    "points": 11000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "tool"
+  },
+  {
+    "id": 95,
+    "name": "$100 Bunnings Gift Card",
+    "sku": "LP-095",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "gift-cards",
+    "subcategoryLabel": "Gift Cards",
+    "size": "$100 Value",
+    "priceFrom": 100,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 100
+      }
+    ],
+    "points": 10000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "gift"
+  },
+  {
+    "id": 96,
+    "name": "$500 JB Hi-Fi Gift Card",
+    "sku": "LP-096",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "gift-cards",
+    "subcategoryLabel": "Gift Cards",
+    "size": "$500 Value",
+    "priceFrom": 500,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 500
+      }
+    ],
+    "points": 50000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "gift"
+  },
+  {
+    "id": 97,
+    "name": "$300 Coles Group Gift Card",
+    "sku": "LP-097",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "gift-cards",
+    "subcategoryLabel": "Gift Cards",
+    "size": "$300 Value",
+    "priceFrom": 300,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 300
+      }
+    ],
+    "points": 30000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "gift"
+  },
+  {
+    "id": 98,
+    "name": "Robot Vacuum Cleaner",
+    "sku": "LP-098",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "homeware",
+    "subcategoryLabel": "Homeware",
+    "size": "",
+    "priceFrom": 280,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 280
+      }
+    ],
+    "points": 28000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "homeware"
+  },
+  {
+    "id": 99,
+    "name": "Coffee Machine",
+    "sku": "LP-099",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "homeware",
+    "subcategoryLabel": "Homeware",
+    "size": "Compact",
+    "priceFrom": 220,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 220
+      }
+    ],
+    "points": 22000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "homeware"
+  },
+  {
+    "id": 100,
+    "name": "Smart TV",
+    "sku": "LP-100",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "homeware",
+    "subcategoryLabel": "Homeware",
+    "size": "55 inch",
+    "priceFrom": 650,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 650
+      }
+    ],
+    "points": 65000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "homeware"
+  },
+  {
+    "id": 101,
+    "name": "Fishing Rod & Tackle Kit",
+    "sku": "LP-101",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "outdoor-gear",
+    "subcategoryLabel": "Outdoor Gear",
+    "size": "Starter Kit",
+    "priceFrom": 180,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 180
+      }
+    ],
+    "points": 18000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 102,
+    "name": "Golf Day Voucher",
+    "sku": "LP-102",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "outdoor-gear",
+    "subcategoryLabel": "Outdoor Gear",
+    "size": "2 Players",
+    "priceFrom": 250,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 250
+      }
+    ],
+    "points": 25000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 103,
+    "name": "Esky & Beach Umbrella Pack",
+    "sku": "LP-103",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "outdoor-gear",
+    "subcategoryLabel": "Outdoor Gear",
+    "size": "Bundle",
+    "priceFrom": 170,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 170
+      }
+    ],
+    "points": 17000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 104,
+    "name": "Camping Tent",
+    "sku": "LP-104",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "camping-gear",
+    "subcategoryLabel": "Camping Gear",
+    "size": "4 Person",
+    "priceFrom": 260,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 260
+      }
+    ],
+    "points": 26000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 105,
+    "name": "Portable Power Station",
+    "sku": "LP-105",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "camping-gear",
+    "subcategoryLabel": "Camping Gear",
+    "size": "300W",
+    "priceFrom": 420,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 420
+      }
+    ],
+    "points": 42000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": true,
+    "imageType": "outdoor"
+  },
+  {
+    "id": 106,
+    "name": "Sleeping Bag Set",
+    "sku": "LP-106",
+    "category": "loyalty-products",
+    "categoryLabel": "Loyalty Products",
+    "subcategory": "camping-gear",
+    "subcategoryLabel": "Camping Gear",
+    "size": "2 Pack",
+    "priceFrom": 140,
+    "tiers": [
+      {
+        "qty": "Redeem",
+        "price": 140
+      }
+    ],
+    "points": 14000,
+    "inStock": true,
+    "isSpecial": false,
+    "isClearance": false,
+    "featured": false,
+    "imageType": "outdoor"
+  }
+]

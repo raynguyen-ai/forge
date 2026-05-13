@@ -1,0 +1,144 @@
+[
+    {
+      "id": "pipe-fittings",
+      "name": "Pipe & Fittings",
+      "count": 395,
+      "subcategories": [
+        { "id": "water-copper-press", "name": "Water Copper Press", "count": 37 },
+        { "id": "gas-copper-press", "name": "Gas Copper Press", "count": 27 },
+        { "id": "high-temp-copper-press", "name": "High Temp Copper Press", "count": 7 },
+        { "id": "copper-capilary", "name": "Copper Capilary", "count": 26 },
+        { "id": "copper-coils", "name": "Copper Coils", "count": 2 },
+        { "id": "screwed", "name": "Screwed", "count": 29 },
+        { "id": "nylon-olive", "name": "Nylon Olive", "count": 14 },
+        { "id": "copper-olive", "name": "Copper Olive", "count": 14 },
+        { "id": "flared-compression", "name": "Flared Compression", "count": 14 },
+        { "id": "dwv-fittings", "name": "DWV Fittings", "count": 58 },
+        { "id": "traps-wastes-grates", "name": "Traps, Wastes & Grates", "count": 43 },
+        { "id": "repairs-expansion-rubber-joiners", "name": "Repairs, Expansion & Rubber Joiners", "count": 12 }
+      ]
+    },
+    {
+      "id": "valves",
+      "name": "Valves",
+      "count": 124,
+      "subcategories": [
+        { "id": "ball-valves", "name": "Ball Valves", "count": 27 },
+        { "id": "tmv-tempering", "name": "TMV & Tempering", "count": 10 },
+        { "id": "ptr-expansion-control", "name": "PTR & Expansion Control", "count": 8 },
+        { "id": "duo-trio-valves", "name": "Duo & Trio Valves", "count": 6 },
+        { "id": "stop-taps", "name": "Stop Taps", "count": 18 }
+      ]
+    },
+    {
+      "id": "tapware",
+      "name": "Tapware",
+      "count": 82,
+      "subcategories": [
+        { "id": "jumper-valve-tapware", "name": "Jumper Valve Tapware", "count": 11 },
+        { "id": "ceramic-disc-tapware", "name": "Ceramic Disc Tapware", "count": 14 },
+        { "id": "mixer-taps", "name": "Mixer Taps", "count": 18 },
+        { "id": "stop-taps-tapware", "name": "Stop Taps", "count": 12 },
+        { "id": "plug-wastes", "name": "Plug & Wastes", "count": 16 }
+      ]
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories",
+      "count": 96,
+      "subcategories": [
+        { "id": "brackets-saddles", "name": "Brackets & Saddles", "count": 20 },
+        { "id": "pex-clips-accessories", "name": "PEX Clips", "count": 16 },
+        { "id": "toilet-spares", "name": "Toilet Spares", "count": 18 },
+        { "id": "cover-plates", "name": "Cover Plates", "count": 10 },
+        { "id": "water-flexible-hoses", "name": "Water Flexible Hoses", "count": 22 },
+        { "id": "gas-flexible-hoses", "name": "Gas Flexible Hoses", "count": 12 },
+        { "id": "hot-water-units", "name": "Hot Water Units", "count": 8 }
+      ]
+    },
+    {
+      "id": "pumps",
+      "name": "Pumps",
+      "count": 38,
+      "subcategories": [
+        { "id": "pressure-pumps", "name": "Pressure Pumps", "count": 12 },
+        { "id": "drainage-pumps", "name": "Drainage Pumps", "count": 10 },
+        { "id": "wastewater-pumps", "name": "Wastewater Pumps", "count": 8 },
+        { "id": "hot-water-circulators", "name": "Hot Water Circulators", "count": 8 }
+      ]
+    },
+    {
+      "id": "fixings",
+      "name": "Fixings",
+      "count": 74,
+      "subcategories": [
+        { "id": "screwz", "name": "Screwz", "count": 16 },
+        { "id": "pex-clips-fixings", "name": "PEX Clips", "count": 14 },
+        { "id": "brackets-saddles-fixings", "name": "Brackets & Saddles", "count": 18 },
+        { "id": "masonry-wall-fixings", "name": "Masonry Wall Fixings", "count": 12 },
+        { "id": "hollow-wall-fixings", "name": "Hollow Wall Fixings", "count": 8 },
+        { "id": "cable-ties", "name": "Cable Ties", "count": 6 }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Tools",
+      "count": 68,
+      "subcategories": [
+        { "id": "hand-tools", "name": "Hand Tools", "count": 18 },
+        { "id": "sds-masonry-drills", "name": "SDS Masonry Drills", "count": 12 },
+        { "id": "drill-driver-bits", "name": "Drill & Driver Bits", "count": 10 },
+        { "id": "cutting-blades", "name": "Cutting Blades", "count": 11 },
+        { "id": "spade-auger-bits", "name": "Spade & Auger Bits", "count": 7 },
+        { "id": "testing-equipments", "name": "Testing Equipments", "count": 10 }
+      ]
+    },
+    {
+      "id": "consumables",
+      "name": "Consumables",
+      "count": 112,
+      "subcategories": [
+        { "id": "silicones", "name": "Silicones", "count": 18 },
+        { "id": "pipe-sealants", "name": "Pipe Sealants", "count": 16 },
+        { "id": "tape-adhesives", "name": "Tape & Adhesives", "count": 20 },
+        { "id": "paints-marking", "name": "Paints & Marking", "count": 12 },
+        { "id": "solder-flux", "name": "Solder & Flux", "count": 14 },
+        { "id": "ppe", "name": "PPE", "count": 18 },
+        { "id": "merchandise", "name": "Merchandise", "count": 14 }
+      ]
+    },
+    {
+      "id": "loyalty-products",
+      "name": "Loyalty Products",
+      "subcategories": [
+        {
+          "id": "forge-merchandise",
+          "name": "Forge Merchandise"
+        },
+        {
+          "id": "trade-rewards",
+          "name": "Trade Rewards"
+        },
+        {
+          "id": "bonus-tools",
+          "name": "Bonus Tools"
+        },
+        {
+          "id": "gift-cards",
+          "name": "Gift Cards"
+        },
+        {
+          "id": "homeware",
+          "name": "Homeware"
+        },
+        {
+          "id": "outdoor-gear",
+          "name": "Outdoor Gear"
+        },
+        {
+          "id": "camping-gear",
+          "name": "Camping Gear"
+        }
+      ]
+    }
+  ]

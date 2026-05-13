@@ -1,0 +1,977 @@
+/* =====================================================
+  FORGE ACCOUNT DASHBOARD
+===================================================== */
+
+.acct-page {
+  background: #eef2f7;
+  color: var(--fp-navy);
+}
+
+.acct-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* =====================================================
+  HERO
+===================================================== */
+
+.acct-hero {
+  padding: clamp(46px, 6vw, 74px) clamp(22px, 6vw, 90px);
+  background: radial-gradient(
+      circle at top right,
+      rgba(48, 174, 241, 0.24),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      rgba(255, 240, 2, 0.14),
+      transparent 28%
+    ),
+    linear-gradient(135deg, #010830 0%, #06104a 58%, #062a78 100%);
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  align-items: flex-end;
+}
+
+.acct-kicker {
+  margin: 0 0 10px;
+  color: var(--fp-blue-light);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.acct-hero h1 {
+  max-width: 760px;
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: clamp(40px, 4.8vw, 66px);
+  line-height: 0.96;
+  letter-spacing: -2.4px;
+  font-weight: 950;
+  text-transform: uppercase;
+}
+
+.acct-hero p {
+  max-width: 690px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 17px;
+  line-height: 1.58;
+}
+
+.acct-hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.acct-btn,
+.acct-outline-btn,
+.acct-outline-light-btn {
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease,
+    box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.acct-btn {
+  border: 0;
+  background: var(--fp-blue);
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 14px 34px rgba(0, 111, 242, 0.24);
+}
+
+.acct-btn:hover {
+  background: var(--fp-blue-light);
+  transform: translateY(-1px);
+  box-shadow: 0 18px 42px rgba(0, 111, 242, 0.28);
+}
+
+.acct-outline-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.acct-outline-btn:hover {
+  background: rgba(255, 255, 255, 0.17);
+  transform: translateY(-1px);
+}
+
+.acct-outline-light-btn {
+  background: #eef6ff;
+  color: var(--fp-blue);
+  border: 1px solid rgba(0, 111, 242, 0.14);
+}
+
+.acct-outline-light-btn:hover {
+  background: #dcecff;
+  color: var(--fp-navy);
+}
+
+/* =====================================================
+  ACCOUNT LAYOUT
+===================================================== */
+
+.acct-layout {
+  padding: clamp(28px, 4vw, 46px) clamp(18px, 6vw, 90px) clamp(54px, 6vw, 78px);
+  background: #f7f9fc;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 30px;
+  align-items: start;
+}
+
+.acct-main {
+  min-width: 0;
+  display: grid;
+  gap: 22px;
+}
+
+/* =====================================================
+  SUMMARY CARDS
+===================================================== */
+
+.acct-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.acct-summary-card {
+  min-height: 164px;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-shadow: 0 16px 38px rgba(1, 8, 48, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.acct-summary-card::after {
+  content: "";
+  position: absolute;
+  inset: auto -35px -45px auto;
+  width: 130px;
+  height: 130px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.13);
+  pointer-events: none;
+}
+
+.acct-summary-card span {
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1;
+}
+
+.acct-summary-card strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: clamp(25px, 2.5vw, 32px);
+  line-height: 1;
+  letter-spacing: -0.9px;
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+}
+
+.acct-summary-card p {
+  margin: 0;
+  color: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0.82;
+  position: relative;
+  z-index: 1;
+}
+
+.acct-summary-card.navy {
+  background: linear-gradient(135deg, #010830 0%, #071556 100%);
+  color: #ffffff;
+}
+
+.acct-summary-card.blue {
+  background: linear-gradient(135deg, var(--fp-blue), var(--fp-blue-light));
+  color: #ffffff;
+}
+
+.acct-summary-card.yellow {
+  background: linear-gradient(135deg, #fff7ce 0%, #fffce8 100%);
+  color: var(--fp-navy);
+}
+
+/* =====================================================
+  PANELS
+===================================================== */
+
+.acct-panel {
+  padding: 26px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  box-shadow: 0 16px 38px rgba(1, 8, 48, 0.055);
+}
+
+.acct-panel-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.acct-panel-head h2 {
+  margin: 0;
+  color: var(--fp-navy);
+  font-size: clamp(24px, 2.5vw, 34px);
+  line-height: 1;
+  letter-spacing: -0.9px;
+  font-weight: 950;
+  text-transform: uppercase;
+}
+
+.acct-panel-head > strong {
+  color: var(--fp-blue);
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 950;
+}
+
+.acct-panel-head.compact {
+  margin-bottom: 18px;
+}
+
+.acct-panel-head.compact h2 {
+  font-size: clamp(22px, 2vw, 30px);
+}
+
+/* =====================================================
+  PROGRESS
+===================================================== */
+
+.acct-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 10px;
+  color: #667085;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.acct-progress-bar {
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(0, 111, 242, 0.1);
+}
+
+.acct-progress-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--fp-blue), var(--fp-blue-light));
+}
+
+.acct-alert {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #fff7ce;
+  color: #6f5300;
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 800;
+}
+
+/* =====================================================
+  ACCOUNT — JOIN POINTS CTA
+===================================================== */
+
+.acct-join-points-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 18px;
+  background: radial-gradient(
+      circle at top right,
+      rgba(255, 240, 2, 0.26),
+      transparent 32%
+    ),
+    linear-gradient(135deg, #eef6ff 0%, #fffde8 100%);
+  border: 1px solid rgba(0, 111, 242, 0.16);
+}
+
+.acct-join-points-card strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--fp-navy);
+  font-size: 18px;
+  font-weight: 950;
+}
+
+.acct-join-points-card span {
+  display: block;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.acct-join-points-card button {
+  min-height: 46px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--fp-blue);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 950;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 14px 30px rgba(0, 111, 242, 0.22);
+  transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+}
+
+.acct-join-points-card button:hover {
+  background: #005ed0;
+  transform: translateY(-1px);
+  box-shadow: 0 16px 34px rgba(0, 111, 242, 0.26);
+}
+
+/* =====================================================
+  ACCOUNT TILES
+===================================================== */
+
+.acct-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.acct-tile {
+  min-height: 106px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #f7f9fc;
+  border: 1px solid rgba(1, 8, 48, 0.06);
+  color: var(--fp-navy);
+  text-decoration: none;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  transition: transform 0.18s ease, box-shadow 0.18s ease,
+    border-color 0.18s ease, background 0.18s ease;
+}
+
+.acct-tile:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 111, 242, 0.22);
+  background: #ffffff;
+  box-shadow: 0 16px 36px rgba(0, 111, 242, 0.08);
+}
+
+.acct-tile-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: #eef6ff;
+  color: var(--fp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.acct-tile strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--fp-navy);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.acct-tile p {
+  margin: 0;
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.38;
+}
+
+/* =====================================================
+  ACTIVITY / ORDERS
+===================================================== */
+
+.acct-activity-list {
+  display: grid;
+  gap: 0;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.acct-activity-row {
+  padding: 17px 18px;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(1, 8, 48, 0.08);
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  text-decoration: none;
+}
+
+.acct-activity-row:last-child {
+  border-bottom: 0;
+}
+
+.acct-activity-row strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--fp-navy);
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.acct-activity-row span {
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.acct-activity-row em {
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 950;
+  white-space: nowrap;
+}
+
+.acct-activity-row em.positive {
+  color: #20a14b;
+}
+
+.acct-activity-row em.negative {
+  color: #e8380a;
+}
+
+.acct-order-link:hover {
+  background: #f7fbff;
+}
+
+/* =====================================================
+  CONTACT SIDEBAR
+===================================================== */
+
+.acct-contact-sidebar {
+  display: grid;
+  gap: 14px;
+}
+
+.acct-contact-card {
+  padding: 22px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  box-shadow: 0 16px 38px rgba(1, 8, 48, 0.055);
+}
+
+.acct-contact-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.acct-avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--fp-blue), var(--fp-blue-light));
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 950;
+  box-shadow: 0 12px 28px rgba(0, 111, 242, 0.22);
+}
+
+.acct-contact-top strong {
+  display: block;
+  color: var(--fp-navy);
+  font-size: 16px;
+  font-weight: 950;
+}
+
+.acct-contact-top span {
+  color: #667085;
+  font-size: 13px;
+}
+
+.acct-contact-card h3 {
+  margin: 0 0 14px;
+  color: var(--fp-navy);
+  font-size: 17px;
+  font-weight: 950;
+}
+
+.acct-contact-detail {
+  display: grid;
+  gap: 8px;
+  color: #344054;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.acct-contact-detail p {
+  margin: 0;
+}
+
+.acct-contact-detail strong {
+  color: var(--fp-navy);
+  font-size: 14px;
+  font-weight: 950;
+}
+
+.acct-small-link,
+.acct-manage-address,
+.acct-points-mini a,
+#accountLogoutButton {
+  min-height: 40px;
+  margin-top: 18px;
+  padding: 0 15px;
+  border-radius: 10px;
+  background: #eef6ff;
+  color: var(--fp-blue);
+  border: 0;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+
+.acct-manage-address,
+.acct-points-mini a {
+  width: 100%;
+  background: var(--fp-blue);
+  color: #ffffff;
+}
+
+.acct-small-link:hover,
+.acct-manage-address:hover,
+.acct-points-mini a:hover,
+#accountLogoutButton:hover {
+  background: var(--fp-blue-light);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Points mini card */
+.acct-points-mini {
+  background: radial-gradient(
+      circle at top right,
+      rgba(255, 240, 2, 0.28),
+      transparent 34%
+    ),
+    #ffffff;
+}
+
+.acct-points-mini div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(1, 8, 48, 0.08);
+}
+
+.acct-points-mini div:last-of-type {
+  border-bottom: 0;
+}
+
+.acct-points-mini span {
+  color: #667085;
+  font-size: 13px;
+}
+
+.acct-points-mini strong {
+  color: var(--fp-navy);
+  font-size: 13px;
+  font-weight: 950;
+}
+
+/* =====================================================
+  ACCOUNT DETAILS PAGE
+===================================================== */
+
+.account-details-layout {
+  padding: clamp(28px, 4vw, 46px) clamp(18px, 6vw, 90px) clamp(54px, 6vw, 78px);
+  background: #f7f9fc;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 30px;
+  align-items: start;
+}
+
+.account-details-main {
+  min-width: 0;
+}
+
+.account-details-sidebar {
+  display: grid;
+  gap: 14px;
+}
+
+.account-details-form {
+  display: grid;
+  gap: 0;
+}
+
+.account-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.account-details-grid label {
+  display: grid;
+  gap: 8px;
+}
+
+.account-details-grid label.full {
+  grid-column: 1 / -1;
+}
+
+.account-details-grid span {
+  color: var(--fp-navy);
+  font-size: 12px;
+  font-weight: 950;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.account-details-grid input,
+.account-details-grid select {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid rgba(1, 8, 48, 0.14);
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--fp-navy);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.account-details-grid input:focus,
+.account-details-grid select:focus {
+  border-color: var(--fp-blue);
+  box-shadow: 0 0 0 4px rgba(0, 111, 242, 0.1);
+}
+
+.account-details-divider {
+  height: 1px;
+  margin: 28px 0;
+  background: rgba(1, 8, 48, 0.08);
+}
+
+.account-details-actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.account-details-actions .acct-btn {
+  cursor: pointer;
+}
+
+.account-details-status {
+  display: none;
+  margin-top: 18px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.account-details-status.show {
+  display: block;
+}
+
+.account-details-status.success {
+  background: #eefbf3;
+  border: 1px solid rgba(32, 161, 75, 0.18);
+  color: #137333;
+}
+
+.account-details-status.error {
+  background: #fff3f0;
+  border: 1px solid rgba(232, 56, 10, 0.18);
+  color: #b42318;
+}
+
+.account-details-sidebar .acct-manage-address:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  background: #d8e6ff;
+  color: var(--fp-blue);
+}
+
+.account-details-sidebar .acct-manage-address:disabled:hover {
+  background: #d8e6ff;
+  color: var(--fp-blue);
+  transform: none;
+}
+
+/* =====================================================
+  SAVED LISTS PAGE
+===================================================== */
+
+.saved-lists-layout {
+  padding: clamp(28px, 4vw, 46px) clamp(18px, 6vw, 90px) clamp(54px, 6vw, 78px);
+  background: #f7f9fc;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 30px;
+  align-items: start;
+}
+
+.saved-lists-main {
+  min-width: 0;
+}
+
+.saved-lists-sidebar {
+  display: grid;
+  gap: 14px;
+}
+
+.saved-list-items {
+  display: grid;
+  gap: 12px;
+}
+
+.saved-list-empty {
+  padding: 44px 24px;
+  border-radius: 18px;
+  background: #f7f9fc;
+  border: 1px dashed rgba(0, 111, 242, 0.24);
+  text-align: center;
+}
+
+.saved-list-empty h3 {
+  margin: 0 0 8px;
+  color: var(--fp-navy);
+  font-size: 24px;
+  font-weight: 950;
+}
+
+.saved-list-empty p {
+  max-width: 480px;
+  margin: 0 auto 20px;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.saved-list-row {
+  padding: 16px;
+  border-radius: 18px;
+  background: #f7f9fc;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+}
+
+.saved-list-thumb {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: #eef6ff;
+  color: var(--fp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 950;
+}
+
+.saved-list-info strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--fp-navy);
+  font-size: 15px;
+  font-weight: 950;
+}
+
+.saved-list-info span {
+  color: #667085;
+  font-size: 13px;
+}
+
+.saved-list-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.saved-list-actions button {
+  min-height: 38px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 0;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 950;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.saved-list-actions button:hover {
+  transform: translateY(-1px);
+}
+
+.saved-list-add-cart {
+  background: var(--fp-blue);
+  color: #ffffff;
+}
+
+.saved-list-add-cart:hover {
+  background: var(--fp-blue-light);
+}
+
+.saved-list-remove {
+  background: #eef6ff;
+  color: var(--fp-blue);
+}
+
+.saved-list-remove:hover {
+  background: #fff3f0;
+  color: #b42318;
+}
+
+#clearSavedListButton {
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+}
+
+/* =====================================================
+  RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+  .acct-layout,
+  .account-details-layout,
+  .saved-lists-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .acct-contact-sidebar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .account-details-sidebar,
+  .saved-lists-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .acct-hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .acct-summary-grid,
+  .acct-tile-grid,
+  .acct-contact-sidebar,
+  .account-details-sidebar,
+  .saved-lists-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .acct-hero-actions,
+  .acct-panel-head,
+  .acct-activity-row,
+  .account-details-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .acct-btn,
+  .acct-outline-btn,
+  .acct-outline-light-btn,
+  .account-details-actions .acct-btn {
+    width: 100%;
+  }
+
+  .acct-activity-row em {
+    align-self: flex-start;
+  }
+
+  .account-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .acct-join-points-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .acct-join-points-card button {
+    width: 100%;
+  }
+
+  .saved-list-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+
+  .saved-list-actions {
+    grid-column: 1 / -1;
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .saved-list-actions button {
+    width: 100%;
+  }
+}

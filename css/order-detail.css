@@ -1,0 +1,227 @@
+/* =====================================================
+  ORDER DETAIL PAGE
+===================================================== */
+
+.order-detail-layout {
+  padding: 42px 90px 72px;
+  background: #f7f9fc;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 28px;
+  align-items: start;
+}
+
+.order-detail-main {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+
+.acct-order-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.acct-order-link:hover {
+  background: #eef6ff;
+}
+
+.order-detail-items {
+  display: grid;
+  gap: 12px;
+}
+
+.order-detail-item {
+  padding: 16px;
+  border-radius: 10px;
+  background: #f7f9fc;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+}
+
+.order-detail-thumb {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: #eef6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fp-blue);
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.order-detail-item-main strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--fp-navy);
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.order-detail-item-main span,
+.order-detail-item-meta span {
+  color: #667085;
+  font-size: 13px;
+}
+
+.order-detail-item-meta {
+  text-align: right;
+}
+
+.order-detail-item-meta strong {
+  display: block;
+  margin-top: 5px;
+  color: var(--fp-navy);
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.order-detail-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.order-detail-info-grid div {
+  padding: 16px;
+  border-radius: 14px;
+  background: #f7f9fc;
+  border: 1px solid rgba(1, 8, 48, 0.08);
+}
+
+.order-detail-info-grid span {
+  display: block;
+  margin-bottom: 8px;
+  color: #667085;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.order-detail-info-grid strong {
+  color: var(--fp-navy);
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 800;
+}
+
+.order-detail-summary {
+  display: grid;
+  gap: 12px;
+}
+
+.order-detail-summary-row,
+.order-detail-summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  color: var(--fp-navy);
+}
+
+.order-detail-summary-row span,
+.order-detail-summary-total span {
+  color: #667085;
+  font-size: 14px;
+}
+
+.order-detail-summary-row strong,
+.order-detail-summary-total strong {
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.order-detail-summary-total {
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(1, 8, 48, 0.1);
+}
+
+.order-detail-summary-total span,
+.order-detail-summary-total strong {
+  color: var(--fp-navy);
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.order-detail-status {
+  display: grid;
+  gap: 14px;
+}
+
+.order-detail-status-pill {
+  width: fit-content;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #eefbf3;
+  color: #137333;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.order-detail-status p {
+  margin: 0;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.order-detail-points {
+  padding: 14px;
+  border-radius: 14px;
+  background: #eef6ff;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.order-detail-points span {
+  color: #667085;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.order-detail-points strong {
+  color: var(--fp-blue);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+@media (max-width: 1100px) {
+  .order-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order-detail-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .order-detail-layout {
+    padding: 28px 18px 54px;
+  }
+
+  .order-detail-item {
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+
+  .order-detail-item-meta {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+
+  .order-detail-info-grid,
+  .order-detail-sidebar {
+    grid-template-columns: 1fr;
+  }
+}

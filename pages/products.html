@@ -1,0 +1,138 @@
+<!-- =====================================================
+  FORGE PRODUCTS / CATEGORY PAGE
+  Default state: Logged Out
+===================================================== -->
+
+<section class="fp-products-page">
+  <div class="fp-products-container">
+    <!-- Dynamic Browse Categories -->
+    <section class="fp-browse-categories" id="browseCategoriesSection">
+      <div class="fp-browse-categories-head">
+        <h2 id="browseCategoriesTitle">Browse Categories</h2>
+      </div>
+
+      <div class="fp-browse-category-row" id="browseCategoryCards">
+        <!-- Dynamic category cards will be rendered from categories.json/products.json -->
+      </div>
+    </section>
+
+    <!-- Breadcrumbs -->
+    <div class="fp-breadcrumbs">
+      <a href="/" data-link>Home</a>
+      <span>›</span>
+      <a href="/products" data-link>Products</a>
+      <span>›</span>
+      <strong id="productsBreadcrumbCurrent">All Categories</strong>
+    </div>
+
+    <!-- Page Header -->
+    <div class="fp-products-header">
+      <div>
+        <p class="fp-products-eyebrow">Trade-only plumbing supplies</p>
+        <h1 id="productsPageTitle">Shop Products</h1>
+        <p class="fp-products-subtitle" id="productsPageSubtitle">
+          Browse Forge’s range of trade plumbing supplies. Login or register to
+          unlock trade pricing.
+        </p>
+      </div>
+
+      <div class="fp-products-count">
+        <strong id="productsCount">75</strong>
+        <span>items</span>
+      </div>
+    </div>
+
+    <!-- Tools Bar -->
+    <div class="fp-products-toolbar">
+      <div class="fp-products-search">
+        <input
+          id="productsSearch"
+          type="search"
+          placeholder="Search products..."
+        />
+      </div>
+
+      <div class="fp-products-controls">
+        <select id="productsSort" aria-label="Sort products">
+          <option value="featured">Sort by: Featured</option>
+          <option value="name-asc">Name: A to Z</option>
+          <option value="name-desc">Name: Z to A</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Layout -->
+    <div class="fp-products-layout">
+      <!-- Sidebar Filters -->
+      <aside class="fp-filter-sidebar">
+        <div class="fp-filter-head">
+          <span>Filters</span>
+        
+          <div class="fp-filter-actions">
+            <button id="toggleProductFilters" type="button" class="fp-filter-toggle">
+              Show filters
+            </button>
+        
+            <button id="clearProductFilters" type="button">Clear all</button>
+          </div>
+        </div>
+
+        <div class="fp-filter-group">
+          <h3>Main Categories</h3>
+
+          <div id="mainCategoryFilters">
+            <!-- Main categories will be rendered from categories.json -->
+          </div>
+        </div>
+
+        <div class="fp-filter-group">
+          <h3>Subcategories</h3>
+
+          <div id="subcategoryFilters">
+            <!-- Subcategories will be rendered from categories.json -->
+          </div>
+        </div>
+
+        <div class="fp-filter-group">
+          <h3>Availability</h3>
+
+          <label>
+            <input
+              id="filterInStock"
+              type="checkbox"
+              class="product-status-filter"
+            />
+            <span>In stock</span>
+          </label>
+
+          <label>
+            <input
+              id="filterSpecials"
+              type="checkbox"
+              class="product-status-filter"
+            />
+            <span>Specials</span>
+          </label>
+
+          <label>
+            <input
+              id="filterClearance"
+              type="checkbox"
+              class="product-status-filter"
+            />
+            <span>Clearance</span>
+          </label>
+        </div>
+      </aside>
+
+      <!-- Products Area -->
+      <main class="fp-products-main">
+        <div class="fp-products-grid" id="productsGrid">
+          <!-- Products will be rendered from products.json -->
+        </div>
+      </main>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,405 @@
+<!-- =====================================================
+  FORGE SIGNUP / MULTI-STEP TRADE ACCOUNT PAGE
+===================================================== -->
+
+<section class="su-page forge-signup-flow">
+  <!-- LEFT: VALUE PROPS -->
+  <div class="su-left">
+    <div class="su-left-bg" id="suParallax"></div>
+
+    <div class="su-left-content">
+      <div class="su-eyebrow">🔒 Licensed Plumbers Only</div>
+
+      <h1>Join the plumbers</h1>
+      <h1 class="yellow">who switch to a better way.</h1>
+
+      <p class="su-left-sub">
+        Trade-only. Wholesale prices. Direct from the manufacturer.
+      </p>
+
+      <div class="su-props-grid">
+        <div class="su-prop-card">
+          <div class="su-prop-card-icon">🎁</div>
+          <div>
+            <div class="su-prop-card-title">Free Welcome Pack</div>
+            <div class="su-prop-card-sub">Delivered to your door</div>
+          </div>
+        </div>
+
+        <div class="su-prop-card">
+          <div class="su-prop-card-icon">💰</div>
+          <div>
+            <div class="su-prop-card-title">Wholesale Prices</div>
+            <div class="su-prop-card-sub">No markups. No middlemen.</div>
+          </div>
+        </div>
+
+        <div class="su-prop-card">
+          <div class="su-prop-card-icon">🚚</div>
+          <div>
+            <div class="su-prop-card-title">Same Day Dispatch</div>
+            <div class="su-prop-card-sub">Order before 3:30pm</div>
+          </div>
+        </div>
+
+        <div class="su-prop-card">
+          <div class="su-prop-card-icon">↩️</div>
+          <div>
+            <div class="su-prop-card-title">365-Day Returns</div>
+            <div class="su-prop-card-sub">No-fuss trade returns</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: FORM -->
+  <div class="su-right">
+    <div class="su-discount">Free Delivery on First Order</div>
+
+    <div class="su-register-heading">Register for an account</div>
+
+    <div class="su-steps">
+      <div class="su-step-wrap">
+        <div class="su-step-dot active" id="dot1">1</div>
+      </div>
+
+      <div class="su-step-line" id="line1"></div>
+
+      <div class="su-step-wrap">
+        <div class="su-step-dot" id="dot2">2</div>
+      </div>
+
+      <div class="su-step-line" id="line2"></div>
+
+      <div class="su-step-wrap">
+        <div class="su-step-dot" id="dot3">3</div>
+      </div>
+
+      <div class="su-step-line" id="line3"></div>
+
+      <div class="su-step-wrap">
+        <div class="su-step-dot" id="dot4">4</div>
+      </div>
+    </div>
+
+    <div class="su-step-labels">
+      <span>Your Details</span>
+      <span>Trade Info</span>
+      <span>Password</span>
+      <span>You’re In</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <div id="step1" class="su-step-panel">
+      <div class="su-form-title">Tell us about yourself</div>
+
+      <p class="su-form-sub">
+        Takes less than 60 seconds. No credit card required.
+      </p>
+
+      <div class="su-field-row">
+        <div class="su-field">
+          <div class="su-input-icon">
+            <span class="icon">👤</span>
+            <input
+              class="su-input"
+              id="signupFirstName"
+              type="text"
+              placeholder="First Name*"
+              data-required="true"
+              data-label="First name"
+            />
+          </div>
+          <div class="su-error"></div>
+        </div>
+
+        <div class="su-field">
+          <input
+            class="su-input"
+            id="signupLastName"
+            type="text"
+            placeholder="Last Name*"
+            data-required="true"
+            data-label="Last name"
+          />
+          <div class="su-error"></div>
+        </div>
+      </div>
+
+      <div class="su-field">
+        <div class="su-input-icon">
+          <span class="icon">✉️</span>
+          <input
+            class="su-input"
+            id="signupEmail"
+            type="email"
+            placeholder="Email*"
+            data-required="true"
+            data-label="Email"
+          />
+        </div>
+        <div class="su-error"></div>
+      </div>
+
+      <div class="su-field">
+        <div class="su-input-icon">
+          <span class="icon">📱</span>
+          <input
+            class="su-input"
+            id="signupPhone"
+            type="tel"
+            inputmode="numeric"
+            pattern="[0-9 ]*"
+            placeholder="Phone*"
+            data-required="true"
+            data-label="Phone"
+            oninput="this.value = this.value.replace(/[^0-9 ]/g, '')"
+          />
+        </div>
+        <div class="su-error"></div>
+      </div>
+
+      <button class="su-submit" type="button" onclick="goStep2()">
+        Continue
+      </button>
+
+      <div class="su-login">
+        Already have an account?
+        <a href="/login" data-link>Log in here</a>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div id="step2" class="su-step-panel" style="display: none">
+      <div class="su-form-title">Confirm your trade details</div>
+
+      <p class="su-form-sub">
+        Forge is trade-only. We use this to verify you're a licensed plumber.
+      </p>
+
+      <div class="su-field">
+        <div class="su-input-icon">
+          <span class="icon">🔧</span>
+          <input
+            class="su-input"
+            id="signupBusiness"
+            type="text"
+            placeholder="Business Name*"
+            data-required="true"
+            data-label="Business name"
+          />
+        </div>
+        <div class="su-error"></div>
+      </div>
+
+      <div class="su-field">
+        <div class="su-input-icon">
+          <span class="icon">🪪</span>
+          <input
+            class="su-input"
+            id="signupLicence"
+            type="text"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            placeholder="Plumbing Licence Number*"
+            data-required="true"
+            data-label="Plumbing licence number"
+            oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+          />
+        </div>
+        <div class="su-error"></div>
+      </div>
+
+      <div class="su-field">
+        <select
+          class="su-input"
+          id="signupState"
+          data-required="true"
+          data-label="Business location"
+        >
+          <option value="">Select state / territory*</option>
+          <option>South Australia</option>
+          <option>Victoria</option>
+          <option>New South Wales</option>
+          <option>Queensland</option>
+          <option>Western Australia</option>
+          <option>Tasmania</option>
+          <option>Australian Capital Territory</option>
+          <option>Northern Territory</option>
+        </select>
+        <div class="su-error"></div>
+      </div>
+
+      <div class="su-trade-badge">
+        <div class="su-trade-badge-icon">⚡</div>
+        <p>We offer exclusive trade prices to licensed plumbers only.</p>
+      </div>
+
+      <button class="su-submit" type="button" onclick="goStep3()">
+        Continue
+      </button>
+
+      <button class="su-back-btn" type="button" onclick="goStep1()">
+        ← Back to your details
+      </button>
+    </div>
+
+    <!-- STEP 3 -->
+    <div id="step3" class="su-step-panel" style="display: none">
+      <div id="step3-form">
+        <div class="su-form-title">Secure your account</div>
+
+        <p class="su-form-sub">
+          Choose a strong password — minimum 6 characters with letters, numbers
+          and symbols.
+        </p>
+
+        <div class="su-field">
+          <label class="su-label">Create Password</label>
+
+          <div class="su-input-icon fp-password-field">
+            <span class="icon">🔒</span>
+            <input
+              class="su-input"
+              type="password"
+              placeholder="Min. 6 characters"
+              id="pwInput"
+              data-required="true"
+              data-label="Password"
+              oninput="checkPw(this.value)"
+            />
+
+            <button
+              type="button"
+              class="fp-password-toggle"
+              data-password-toggle="pwInput"
+              aria-label="Show password"
+            ></button>
+          </div>
+
+          <div class="su-pw-strength">
+            <div class="su-pw-bar" id="bar1"></div>
+            <div class="su-pw-bar" id="bar2"></div>
+            <div class="su-pw-bar" id="bar3"></div>
+            <div class="su-pw-bar" id="bar4"></div>
+          </div>
+
+          <div class="su-pw-hint" id="pwHint">
+            Use letters, numbers &amp; symbols for a strong password
+          </div>
+          <div class="su-error"></div>
+        </div>
+
+        <div class="su-field">
+          <label class="su-label">Confirm Password</label>
+
+          <div class="su-input-icon fp-password-field">
+            <span class="icon">🔒</span>
+            <input
+              class="su-input"
+              type="password"
+              placeholder="Repeat your password"
+              id="confirmPwInput"
+              data-required="true"
+              data-label="Confirm password"
+            />
+
+            <button
+              type="button"
+              class="fp-password-toggle"
+              data-password-toggle="confirmPwInput"
+              aria-label="Show password"
+            ></button>
+          </div>
+          <div class="su-error"></div>
+        </div>
+
+        <div class="su-checkboxes">
+          <label class="su-checkbox-label su-field">
+            <input
+              type="checkbox"
+              id="signupTerms"
+              data-required="true"
+              data-label="Terms and Privacy Policy"
+            />
+            <span>
+              I agree to the Forge Plumbing
+              <a href="#" target="_blank">Terms of Use</a>
+              &amp;
+              <a href="#" target="_blank">Privacy Policy</a>
+            </span>
+            <div class="su-error"></div>
+          </label>
+
+          <label class="su-checkbox-label su-field">
+            <input
+              type="checkbox"
+              id="signupPlumber"
+              data-required="true"
+              data-label="Licensed plumber confirmation"
+            />
+            <span>I am a licensed plumber</span>
+            <div class="su-error"></div>
+          </label>
+        </div>
+
+        <div class="su-checkboxes">
+          <label class="su-checkbox-label">
+            <input type="checkbox" id="signupJoinLoyalty" />
+            <span>
+              Opt me in to the Forge Plumbers Points Program.
+              <small>
+                Earn 1 point for every $1 ex GST spent and redeem points at
+                checkout or in the Points Store.
+              </small>
+            </span>
+          </label>
+        </div>
+
+        <div class="su-checkboxes">
+          <label class="su-checkbox-label">
+            <input type="checkbox" id="signupMarketingOptIn" />
+            <span>
+              Sign me up for Forge offers, product updates and trade-only
+              promotions.
+            </span>
+          </label>
+        </div>
+
+        <div class="su-trade-badge">
+          <div class="su-trade-badge-icon">🎉</div>
+          <p>
+            Almost there. Once registered, you’ll get
+            <strong>free delivery on your first order</strong> and a
+            <strong>Welcome Pack</strong> sent to you.
+          </p>
+        </div>
+
+        <button class="su-submit" type="button" onclick="submitAccount()">
+          Create My Account
+        </button>
+
+        <button class="su-back-btn" type="button" onclick="goStep2()">
+          ← Back to trade details
+        </button>
+      </div>
+
+      <div id="step3-success" class="su-success" style="display: none">
+        <div class="su-success-icon">🎉</div>
+
+        <h2>You’re in, mate.</h2>
+
+        <p>
+          Your Forge account request has been received. Your
+          <span>free delivery</span> is waiting once your trade access is
+          approved.
+        </p>
+
+        <a href="/products" class="su-submit su-success-btn" data-link>
+          Start Shopping Now →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

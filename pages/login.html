@@ -1,0 +1,108 @@
+<!-- =====================================================
+  FORGE LOGIN PAGE
+===================================================== -->
+
+<section class="fp-auth-page">
+  <div class="fp-auth-container">
+    <div class="fp-auth-panel">
+      <div class="fp-auth-brand">
+        <p class="fp-auth-eyebrow">Trade-only access</p>
+        <h1>Login to unlock Forge trade pricing.</h1>
+        <p>
+          Access exclusive plumber pricing, saved lists, faster reordering and
+          online account tools.
+        </p>
+      </div>
+
+      <div class="fp-auth-benefits">
+        <div>
+          <strong>Same-day dispatch</strong>
+          <span>Order before 3:30pm</span>
+        </div>
+
+        <div>
+          <strong>Trade pricing</strong>
+          <span>For licensed plumbers only</span>
+        </div>
+
+        <div>
+          <strong>Fast reordering</strong>
+          <span>Saved lists and account history</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="fp-auth-card">
+      <div class="fp-auth-card-head">
+        <h2>Welcome back</h2>
+        <p>Login to your Forge trade account.</p>
+      </div>
+
+      <form class="fp-auth-form" id="loginForm">
+        <div class="fp-login-error" id="loginError" aria-live="polite"></div>
+
+        <label>
+          <span>Email address</span>
+          <input
+            id="loginEmail"
+            type="email"
+            placeholder="you@business.com.au"
+            autocomplete="email"
+            required
+          />
+        </label>
+
+        <label>
+          <span>Password</span>
+
+          <div class="fp-password-field">
+            <input
+              id="loginPassword"
+              type="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            />
+
+            <button
+              type="button"
+              class="fp-password-toggle"
+              data-password-toggle="loginPassword"
+              aria-label="Show password"
+            >
+              👁
+            </button>
+          </div>
+        </label>
+
+        <div class="fp-auth-row">
+          <label class="fp-auth-check">
+            <input id="loginRemember" type="checkbox" />
+            <span>Remember me</span>
+          </label>
+
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="fp-auth-submit">Login</button>
+
+        <button type="button" class="fp-auth-demo" id="demoLoginButton">
+          Use demo trade account
+        </button>
+      </form>
+
+      <div class="fp-auth-divider">
+        <span>New to Forge?</span>
+      </div>
+
+      <a href="/signup" class="fp-auth-secondary" data-link>
+        Register for trade access
+      </a>
+
+      <p class="fp-auth-note">
+        Forge is available to licensed plumbers only. Account approval may be
+        required before trade pricing is unlocked.
+      </p>
+    </div>
+  </div>
+</section>

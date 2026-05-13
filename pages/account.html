@@ -1,0 +1,304 @@
+<!-- =====================================================
+  FORGE ACCOUNT DASHBOARD / MY POINTS PAGE
+===================================================== -->
+
+<section class="acct-page">
+  <div class="acct-wrapper">
+    <!-- Hero / Summary -->
+    <section class="acct-hero">
+      <div>
+        <p class="acct-kicker">My Account</p>
+        <h1 id="accountHeroTitle">Welcome back.</h1>
+        <p>
+          Manage your Forge account, track orders and invoices, view documents,
+          and keep an eye on your Forge Plumbers Points.
+        </p>
+      </div>
+
+      <div class="acct-hero-actions">
+        <a href="/points-store" class="acct-btn" data-link>Shop Rewards</a>
+        <a href="/products" class="acct-outline-btn" data-link>
+          Order Products
+        </a>
+      </div>
+    </section>
+
+    <!-- Account Body -->
+    <section class="acct-layout">
+      <!-- Main Content -->
+      <main class="acct-main">
+        <!-- Points Summary -->
+        <div class="acct-summary-grid">
+          <article class="acct-summary-card navy">
+            <span>Current Status</span>
+            <strong id="accountTierName">—</strong>
+            <p id="accountTierNote">Valid while account remains active</p>
+          </article>
+
+          <article class="acct-summary-card blue">
+            <span>Available Points</span>
+            <strong id="accountAvailablePoints">0 pts</strong>
+            <p id="accountPointsValue">$0.00 checkout value</p>
+          </article>
+
+          <article class="acct-summary-card yellow">
+            <span id="accountNextTierLabel">Spend to next tier</span>
+            <strong id="accountSpendToNext">$0</strong>
+            <p id="accountYearlySpend">Current yearly spend: $0</p>
+          </article>
+        </div>
+
+        <!-- Progress -->
+        <section class="acct-panel">
+          <div class="acct-panel-head">
+            <div>
+              <p class="acct-kicker">Forge Plumbers Points</p>
+              <h2 id="accountProgressTitle">Tier Progress</h2>
+            </div>
+
+            <strong id="accountProgressPercent">0%</strong>
+          </div>
+
+          <div class="acct-progress-labels">
+            <span id="accountProgressStart">Current tier</span>
+            <span id="accountProgressEnd">Next tier</span>
+          </div>
+
+          <div class="acct-progress-bar">
+            <span id="accountProgressBar" style="width: 0%"></span>
+          </div>
+
+          <div class="acct-alert" id="accountProgressAlert">
+            Keep ordering with Forge to build your yearly spend and unlock
+            higher status.
+          </div>
+        </section>
+
+        <!-- Official Account Dashboard Tiles -->
+        <section class="acct-panel">
+          <div class="acct-panel-head">
+            <div>
+              <p class="acct-kicker">Account Dashboard</p>
+              <h2>Manage your Forge account</h2>
+            </div>
+          </div>
+
+          <div class="acct-tile-grid">
+            <a
+              href="#accountOrdersPanel"
+              class="acct-tile"
+              id="accountOrdersTile"
+            >
+              <span class="acct-tile-icon">🛍️</span>
+              <div>
+                <strong>Your Orders</strong>
+                <p id="accountOrdersTileText">View your recent orders.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">🧾</span>
+              <div>
+                <strong>Your Invoices</strong>
+                <p>Follow, download or pay your invoices.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">💳</span>
+              <div>
+                <strong>Payment Methods</strong>
+                <p>Manage your saved payment methods.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">📁</span>
+              <div>
+                <strong>Projects</strong>
+                <p>Follow the evolution of your projects.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">📋</span>
+              <div>
+                <strong>Tasks</strong>
+                <p>Follow and comment on tasks for your projects.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">🎧</span>
+              <div>
+                <strong>Tickets</strong>
+                <p>Follow all your helpdesk tickets.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">📄</span>
+              <div>
+                <strong>Requests for Quotation</strong>
+                <p>Follow your requests for quotation.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">📦</span>
+              <div>
+                <strong>Our Orders</strong>
+                <p>Follow orders you have to fulfil.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">📑</span>
+              <div>
+                <strong>Our Invoices</strong>
+                <p>Follow, download or pay our invoices.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">🔐</span>
+              <div>
+                <strong>Connection &amp; Security</strong>
+                <p>Configure your connection parameters.</p>
+              </div>
+            </a>
+
+            <a href="#" class="acct-tile">
+              <span class="acct-tile-icon">🗂️</span>
+              <div>
+                <strong>Documents</strong>
+                <p>Access all your account documents.</p>
+              </div>
+            </a>
+
+            <a
+              href="/saved-lists"
+              class="acct-tile"
+              data-link
+              id="accountSavedListsTile"
+            >
+              <span class="acct-tile-icon">⭐</span>
+              <div>
+                <strong>Saved Lists</strong>
+                <p id="accountSavedListsTileText">
+                  Save products and reorder faster.
+                </p>
+              </div>
+            </a>
+
+            <a href="/points-store" class="acct-tile" data-link>
+              <span class="acct-tile-icon">🎁</span>
+              <div>
+                <strong>Points Store</strong>
+                <p>Redeem your Forge Plumbers Points.</p>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Recent Orders -->
+        <section class="acct-panel" id="accountOrdersPanel">
+          <div class="acct-panel-head">
+            <div>
+              <p class="acct-kicker">Orders</p>
+              <h2>Recent orders</h2>
+            </div>
+          </div>
+
+          <div class="acct-activity-list" id="accountOrdersList"></div>
+        </section>
+
+        <!-- Recent Activity -->
+        <section class="acct-panel">
+          <div class="acct-panel-head">
+            <div>
+              <p class="acct-kicker">Recent Activity</p>
+              <h2>Points history</h2>
+            </div>
+          </div>
+
+          <div class="acct-activity-list" id="accountActivityList"></div>
+        </section>
+      </main>
+
+      <!-- Account Contact Sidebar -->
+      <aside class="acct-contact-sidebar">
+        <div class="acct-contact-card">
+          <div class="acct-contact-top">
+            <div class="acct-avatar" id="accountAvatar">—</div>
+            <div>
+              <strong id="accountContactName">Customer</strong>
+              <span id="accountBusinessName">Business account</span>
+            </div>
+          </div>
+
+          <div class="acct-contact-detail">
+            <p id="accountAddressBlock">📍 No address saved</p>
+            <p id="accountPhone">📞 —</p>
+            <p id="accountEmail">✉️ —</p>
+          </div>
+
+          <a href="/account-details" data-link class="acct-small-link">
+            ✎ Edit information
+          </a>
+        </div>
+
+        <div class="acct-contact-card">
+          <h3>Your contact</h3>
+
+          <div class="acct-contact-detail">
+            <strong>Tanner Selby</strong>
+            <p>✉️ sales@forgeplumbing.com.au</p>
+            <p>📞 0435 169 377</p>
+            <p>📍 938 South Rd, Unit 8</p>
+          </div>
+
+          <a href="/account-details" data-link class="acct-manage-address">
+            Manage Address
+          </a>
+        </div>
+
+        <div class="acct-contact-card acct-points-mini">
+          <h3>Quick points summary</h3>
+
+          <div>
+            <span>Available</span>
+            <strong id="accountMiniPoints">0 pts</strong>
+          </div>
+
+          <div>
+            <span>Current tier</span>
+            <strong id="accountMiniTier">None</strong>
+          </div>
+
+          <div>
+            <span>Checkout value</span>
+            <strong id="accountMiniValue">$0.00</strong>
+          </div>
+
+          <a href="/points-store" data-link>Redeem points</a>
+        </div>
+
+        <div class="acct-contact-card">
+          <h3>Account session</h3>
+          <div class="acct-contact-detail">
+            <p>You are currently logged in on this staging prototype.</p>
+          </div>
+
+          <button
+            type="button"
+            class="acct-manage-address"
+            id="accountLogoutButton"
+          >
+            Log out
+          </button>
+        </div>
+      </aside>
+    </section>
+  </div>
+</section>

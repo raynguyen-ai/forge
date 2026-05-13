@@ -1,0 +1,187 @@
+[
+    {
+      "id": "van-stock-essentials",
+      "slug": "van-stock-essentials",
+      "title": "Van stock essentials every plumber should keep on hand.",
+      "excerpt": "A practical guide to keeping the right fittings, valves and everyday essentials ready so you are not losing time on last-minute merchant runs.",
+      "category": "Trade Tips",
+      "categoryId": "trade-tips",
+      "author": "Forge Team",
+      "date": "2026-05-12",
+      "displayDate": "12 May 2026",
+      "readTime": "5 min read",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1400&q=80",
+      "imageAlt": "Plumber working under sink",
+      "tags": ["Van Stock", "Trade Tips", "Ordering"],
+      "seoTitle": "Van Stock Essentials for Plumbers | Forge Plumbing",
+      "metaDescription": "A practical van stock guide for licensed plumbers to reduce supplier runs, keep jobs moving and make repeat ordering easier.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Running out of basic stock mid-job is one of the easiest ways to lose time. A better van stock system helps you stay ready without carrying unnecessary gear."
+        },
+        {
+          "type": "heading",
+          "text": "Why van stock matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "The goal is not to overload the van. The goal is to keep the everyday essentials ready so one missing fitting does not turn into a wasted supplier run."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Reduce emergency merchant runs",
+            "Keep common job gear ready",
+            "Make repeat ordering easier",
+            "Save time before and after jobs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-to-choose-mini-stops",
+      "slug": "how-to-choose-mini-stops",
+      "title": "How to choose the right mini stop for the job.",
+      "excerpt": "A simple guide to sizes, use cases and what to check before stocking up.",
+      "category": "Product Guides",
+      "categoryId": "product-guides",
+      "author": "Forge Team",
+      "date": "2026-05-10",
+      "displayDate": "10 May 2026",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1581092921461-39b2f2f8a7b5?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Plumbing fittings",
+      "tags": ["Mini Stops", "Valves", "Product Guide"],
+      "seoTitle": "How to Choose Mini Stops | Forge Plumbing",
+      "metaDescription": "A simple guide for licensed plumbers on choosing the right mini stop for the job.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Mini stops are one of those small products plumbers reach for constantly. Choosing the right one comes down to size, use case and job requirements."
+        }
+      ]
+    },
+    {
+      "id": "order-before-cutoff",
+      "slug": "order-before-cutoff",
+      "title": "How Forge same-day despatch helps keep jobs moving.",
+      "excerpt": "Order before the cut-off and avoid letting one missing fitting slow the whole day down.",
+      "category": "Forge News",
+      "categoryId": "forge-news",
+      "author": "Forge Team",
+      "date": "2026-05-08",
+      "displayDate": "8 May 2026",
+      "readTime": "3 min read",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Team working around a table",
+      "tags": ["Delivery", "Ordering", "Same-Day Despatch"],
+      "seoTitle": "Same-Day Despatch for Plumbing Supplies | Forge Plumbing",
+      "metaDescription": "Learn how Forge same-day despatch helps licensed plumbers keep jobs moving and reduce supplier runaround.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "When stock is sorted earlier, the job runs smoother. Forge’s online ordering model is designed to help plumbers get organised without wasting time at merchant counters."
+        }
+      ]
+    },
+    {
+      "id": "reduce-merchant-runs",
+      "slug": "reduce-merchant-runs",
+      "title": "How to cut down supplier runs without risking stockouts.",
+      "excerpt": "A better stock routine can save hours every week without filling the van with gear you do not need.",
+      "category": "Trade Tips",
+      "categoryId": "trade-tips",
+      "author": "Forge Team",
+      "date": "2026-05-05",
+      "displayDate": "5 May 2026",
+      "readTime": "5 min read",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Trades vehicle on site",
+      "tags": ["Stock Control", "Trade Tips", "Time Saving"],
+      "seoTitle": "How Plumbers Can Reduce Supplier Runs | Forge Plumbing",
+      "metaDescription": "Practical stock and ordering tips to help licensed plumbers reduce supplier runs and save billable hours.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Supplier runs feel normal until you add up the lost time. The better approach is to build a simple reorder rhythm around your most-used products."
+        }
+      ]
+    },
+    {
+      "id": "copper-press-basics",
+      "slug": "copper-press-basics",
+      "title": "Copper press basics: what to check before you order.",
+      "excerpt": "A straightforward guide for checking sizing, compatibility and job requirements.",
+      "category": "Product Guides",
+      "categoryId": "product-guides",
+      "author": "Forge Team",
+      "date": "2026-05-01",
+      "displayDate": "1 May 2026",
+      "readTime": "6 min read",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Tradesperson working",
+      "tags": ["Copper Press", "Product Guide", "Fittings"],
+      "seoTitle": "Copper Press Basics for Plumbers | Forge Plumbing",
+      "metaDescription": "A simple copper press guide covering sizing, compatibility and key checks before ordering.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Copper press products make ordering easier when the sizing and job requirements are clear before checkout."
+        }
+      ]
+    },
+    {
+      "id": "save-billable-hours",
+      "slug": "save-billable-hours",
+      "title": "The hidden cost of losing billable hours to stock runs.",
+      "excerpt": "Time spent driving, waiting and chasing parts can quietly eat into margin.",
+      "category": "Business Tips",
+      "categoryId": "business-tips",
+      "author": "Forge Team",
+      "date": "2026-04-28",
+      "displayDate": "28 April 2026",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Business team meeting",
+      "tags": ["Business", "Margin", "Time Saving"],
+      "seoTitle": "The Hidden Cost of Plumbing Supplier Runs | Forge Plumbing",
+      "metaDescription": "Understand how supplier runs can eat into billable hours and plumbing business margins.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The supplier run might not show as a line item, but it still costs the business. Every hour spent chasing stock is an hour not spent on paid work."
+        }
+      ]
+    },
+    {
+      "id": "plumbers-points-explained",
+      "slug": "plumbers-points-explained",
+      "title": "Plumbers Points explained: how rewards work at Forge.",
+      "excerpt": "Earn points when you order and redeem them through checkout or the Points Store.",
+      "category": "Forge News",
+      "categoryId": "forge-news",
+      "author": "Forge Team",
+      "date": "2026-04-24",
+      "displayDate": "24 April 2026",
+      "readTime": "3 min read",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Customer using laptop",
+      "tags": ["Plumbers Points", "Rewards", "Forge News"],
+      "seoTitle": "Plumbers Points Explained | Forge Plumbing",
+      "metaDescription": "Learn how Plumbers Points work at Forge and how trade customers can earn and redeem rewards.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Plumbers Points are designed to give trade customers extra value when they order through Forge."
+        }
+      ]
+    }
+  ]

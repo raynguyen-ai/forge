@@ -1,0 +1,204 @@
+<!-- =====================================================
+  FORGE PRODUCT DETAIL PAGE
+  Dynamic product data will be loaded from products.json
+===================================================== -->
+
+<section class="fp-pdp-page">
+  <div class="fp-pdp-container">
+    <!-- Breadcrumbs -->
+    <div class="fp-breadcrumbs">
+      <a href="/" data-link>Home</a>
+      <span>›</span>
+      <a href="/products" data-link>Products</a>
+      <span>›</span>
+      <strong id="pdpBreadcrumbName">Product Detail</strong>
+    </div>
+
+    <!-- Product Hero -->
+    <div class="fp-pdp-layout">
+      <!-- Product Gallery -->
+      <section class="fp-pdp-gallery">
+        <div class="fp-pdp-main-image" id="pdpMainImage">
+          <span class="fp-product-badge" id="pdpSpecialBadge">Special</span>
+
+          <button
+            class="fp-wishlist fp-pdp-wishlist"
+            type="button"
+            aria-label="Add to wishlist"
+          >
+            ♡
+          </button>
+
+          <div class="fp-product-visual copper" id="pdpProductVisual">
+            <span id="pdpProductIcon">⟡</span>
+          </div>
+        </div>
+
+        <div class="fp-pdp-thumbs" id="pdpImageThumbs">
+          <!-- Product image thumbnails rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Product Info -->
+      <section class="fp-pdp-info">
+        <div class="fp-pdp-meta-row">
+          <span id="pdpCategory">Category</span>
+          <span id="pdpSize">Size</span>
+          <span id="pdpStock" class="fp-product-stock in-stock">In stock</span>
+        </div>
+
+        <h1 id="pdpTitle">Product Name</h1>
+
+        <p class="fp-pdp-sku" id="pdpSku">SKU: —</p>
+
+        <p class="fp-pdp-summary" id="pdpSummary">
+          Trade-only plumbing supply product available for licensed plumbers.
+          Login or register to unlock trade pricing and place an order online.
+        </p>
+
+        <!-- Logged-out Price Gate -->
+        <div class="fp-pdp-price-gate" id="pdpLoggedOutPanel">
+          <div>
+            <strong>Trade pricing locked</strong>
+            <p>Login or register to see your exclusive Forge trade price.</p>
+          </div>
+
+          <div class="fp-pdp-gate-actions">
+            <a href="/login" data-link>Login</a>
+            <a href="/signup" data-link>Register</a>
+          </div>
+        </div>
+
+        <!-- Logged-in Pricing -->
+        <div class="fp-pdp-price-panel" id="pdpLoggedInPanel">
+          <div class="fp-pdp-price-from">
+            <span>From</span>
+            <strong id="pdpPriceFrom">$0.00</strong>
+            <em>ex GST</em>
+          </div>
+
+          <div class="fp-pdp-price-tiers" id="pdpPriceTiers">
+            <!-- Tiers rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Purchase Actions -->
+        <div class="fp-pdp-actions" id="pdpActions">
+          <div class="fp-qty-control fp-pdp-qty">
+            <button
+              type="button"
+              id="pdpQtyMinus"
+              aria-label="Decrease quantity"
+            >
+              −
+            </button>
+
+            <input
+              type="number"
+              value="1"
+              min="1"
+              id="pdpQtyInput"
+              aria-label="Quantity"
+            />
+
+            <button
+              type="button"
+              id="pdpQtyPlus"
+              aria-label="Increase quantity"
+            >
+              +
+            </button>
+          </div>
+
+          <button class="fp-pdp-add-cart" id="pdpAddToCart" type="button">
+            Add to Cart
+          </button>
+
+          <button class="fp-pdp-add-list" type="button">+ Add to List</button>
+        </div>
+
+        <div
+          class="fp-pdp-cart-status"
+          id="pdpCartStatus"
+          aria-live="polite"
+        ></div>
+
+        <!-- Service Promises -->
+        <div class="fp-pdp-promises">
+          <div>
+            <strong>Same-day dispatch</strong>
+            <span>Order before 3:30pm</span>
+          </div>
+
+          <div>
+            <strong>Free delivery</strong>
+            <span>On orders over $200</span>
+          </div>
+
+          <div>
+            <strong>365-day returns</strong>
+            <span>Trade-friendly returns</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Product Details -->
+    <section class="fp-pdp-details">
+      <div class="fp-pdp-detail-card">
+        <h2>Product Details</h2>
+
+        <p id="pdpDescription">
+          This mock product detail page is designed for the Forge prototype. The
+          final version can pull specifications, documents, variants and stock
+          information from the real backend.
+        </p>
+
+        <div class="fp-pdp-spec-grid">
+          <div>
+            <span>Category</span>
+            <strong id="pdpSpecCategory">—</strong>
+          </div>
+
+          <div>
+            <span>Subcategory</span>
+            <strong id="pdpSpecSubcategory">—</strong>
+          </div>
+
+          <div>
+            <span>Size</span>
+            <strong id="pdpSpecSize">—</strong>
+          </div>
+
+          <div>
+            <span>Status</span>
+            <strong id="pdpSpecStock">—</strong>
+          </div>
+        </div>
+      </div>
+
+      <aside class="fp-pdp-side-card">
+        <h3>Why buy from Forge?</h3>
+
+        <ul>
+          <li>Trade pricing for licensed plumbers</li>
+          <li>Online ordering 24/7</li>
+          <li>Same-day dispatch available</li>
+          <li>Delivered to site or door</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- Related Products -->
+    <section class="fp-related-products">
+      <div class="fp-related-heading">
+        <h2>Related Products</h2>
+        <a href="/products" data-link>View all products</a>
+      </div>
+
+      <div class="fp-products-grid" id="relatedProductsGrid">
+        <!-- Related products rendered by JS later -->
+      </div>
+    </section>
+  </div>
+</section>

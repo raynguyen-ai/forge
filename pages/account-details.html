@@ -1,0 +1,167 @@
+<!-- =====================================================
+  FORGE ACCOUNT DETAILS PAGE
+===================================================== -->
+
+<section class="acct-page account-details-page">
+  <div class="acct-wrapper">
+    <section class="acct-hero">
+      <div>
+        <p class="acct-kicker">Account Details</p>
+        <h1>Manage your trade account.</h1>
+        <p>
+          Update your business details, contact information and default delivery
+          address for faster checkout.
+        </p>
+      </div>
+
+      <div class="acct-hero-actions">
+        <a href="/account" class="acct-outline-btn" data-link>
+          Back to Account
+        </a>
+      </div>
+    </section>
+
+    <section class="account-details-layout">
+      <main class="account-details-main">
+        <section class="acct-panel">
+          <div class="acct-panel-head">
+            <div>
+              <p class="acct-kicker">Profile</p>
+              <h2>Business & contact details</h2>
+            </div>
+          </div>
+
+          <form class="account-details-form" id="accountDetailsForm">
+            <div class="account-details-grid">
+              <label>
+                <span>First Name</span>
+                <input type="text" id="accountFirstName" />
+              </label>
+
+              <label>
+                <span>Last Name</span>
+                <input type="text" id="accountLastName" />
+              </label>
+
+              <label>
+                <span>Business Name</span>
+                <input type="text" id="accountBusinessNameInput" />
+              </label>
+
+              <label>
+                <span>Licence Number</span>
+                <input type="text" id="accountLicenceNumber" />
+              </label>
+
+              <label>
+                <span>Email Address</span>
+                <input type="email" id="accountEmailInput" />
+              </label>
+
+              <label>
+                <span>Phone Number</span>
+                <input type="tel" id="accountPhoneInput" />
+              </label>
+            </div>
+
+            <div class="account-details-divider"></div>
+
+            <div class="acct-panel-head compact">
+              <div>
+                <p class="acct-kicker">Default Address</p>
+                <h2>Delivery address</h2>
+              </div>
+            </div>
+
+            <div class="account-details-grid">
+              <label class="full">
+                <span>Street Address</span>
+                <input type="text" id="accountStreet" />
+              </label>
+
+              <label>
+                <span>Suburb</span>
+                <input type="text" id="accountSuburb" />
+              </label>
+
+              <label>
+                <span>State</span>
+                <select id="accountState">
+                  <option value="">Select state / territory</option>
+                  <option value="South Australia">South Australia</option>
+                  <option value="Victoria">Victoria</option>
+                  <option value="New South Wales">New South Wales</option>
+                  <option value="Queensland">Queensland</option>
+                  <option value="Western Australia">Western Australia</option>
+                  <option value="Tasmania">Tasmania</option>
+                  <option value="Australian Capital Territory">
+                    Australian Capital Territory
+                  </option>
+                  <option value="Northern Territory">Northern Territory</option>
+                </select>
+              </label>
+
+              <label>
+                <span>Postcode</span>
+                <input type="text" id="accountPostcode" inputmode="numeric" />
+              </label>
+
+              <label>
+                <span>Country</span>
+                <input type="text" id="accountCountry" />
+              </label>
+            </div>
+
+            <div class="account-details-status" id="accountDetailsStatus"></div>
+
+            <div class="account-details-actions">
+              <button type="submit" class="acct-btn">
+                Save Account Details
+              </button>
+
+              <a href="/account" data-link class="acct-outline-light-btn">
+                Cancel
+              </a>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <aside class="account-details-sidebar">
+        <div class="acct-contact-card">
+          <h3>Account preview</h3>
+
+          <div class="acct-contact-top">
+            <div class="acct-avatar" id="accountDetailsAvatar">—</div>
+            <div>
+              <strong id="accountDetailsPreviewName">Customer</strong>
+              <span id="accountDetailsPreviewBusiness">Business account</span>
+            </div>
+          </div>
+
+          <div class="acct-contact-detail">
+            <p id="accountDetailsPreviewEmail">✉️ —</p>
+            <p id="accountDetailsPreviewPhone">📞 —</p>
+            <p id="accountDetailsPreviewAddress">📍 No address saved</p>
+          </div>
+        </div>
+
+        <div class="acct-contact-card">
+          <h3>Password</h3>
+
+          <div class="acct-contact-detail">
+            <p>
+              Password updates are shown as a placeholder in this prototype. In
+              the live site, this would connect to the real account security
+              flow.
+            </p>
+          </div>
+
+          <button type="button" class="acct-manage-address" disabled>
+            Change Password
+          </button>
+        </div>
+      </aside>
+    </section>
+  </div>
+</section>
